@@ -1,0 +1,12 @@
+{
+    "Arena.Component.Namespace": "gvlcc",
+    "FirstTabSetting": 1,
+    "ShortItemSettings": [
+        "resource_packs\\resource_pack_o0zdVKIg\\ui",
+        "behavior_packs\\behavior_pack_f7MohgMv\\Presets",
+        "resource_packs\\resource_pack_o0zdVKIg\\models",
+        "resource_packs\\resource_pack_o0zdVKIg\\textures"
+    ],
+    "Uluru.autoLayerDict": {},
+    "Uluru.checkSuspectOldUI": true
+}

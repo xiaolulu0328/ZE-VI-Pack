@@ -1,0 +1,50 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "minecraft:arrow",
+      "is_spawnable": false,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+    "components": {
+      "minecraft:collision_box": {
+        "width": 0.1,
+        "height": 0.1
+      },
+      "minecraft:projectile": {
+        "on_hit": {
+          "impact_damage": {
+            "damage": 0,
+            "knockback": true,
+            "destroy_on_hit": true
+          },
+          "spawn_chance": {
+            "first_spawn_chance": 1.00,
+            "second_spawn_chance": 0.00,
+            "first_spawn_count": 1,
+            "second_spawn_count": 1,
+            "spawn_definition": "gvlcc:soundexplode",
+            "spawn_baby": false
+          },
+          "remove_on_hit": {},
+          "particle_on_hit": {
+            "particle_type": "iconcrack",
+            "num_particles": 6,
+            "on_entity_hit": true,
+            "on_other_hit": true
+          }
+        },
+        "power": 8.00,
+        "gravity": 0.00,
+        "angle_offset": 0.0
+      },
+	    "minecraft:physics": {
+      },
+      "minecraft:pushable": {
+        "is_pushable": true,
+        "is_pushable_by_piston": true
+      }
+    }
+  }
+}

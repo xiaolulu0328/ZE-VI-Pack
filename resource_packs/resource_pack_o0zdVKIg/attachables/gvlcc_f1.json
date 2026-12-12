@@ -1,0 +1,28 @@
+{
+    "format_version": "1.10.0",
+    "minecraft:attachable": {
+        "description": {
+            "animations": {
+                "default": "animation.warden_helmet.scaling"
+            },
+            "geometry": {
+                "default": "geometry.warden_helmet"
+            },
+            "identifier": "gvlcc:f1",
+            "materials": {
+                "default": "armor",
+                "enchanted": "armor_enchanted"
+            },
+            "render_controllers": [
+                "controller.render.armor"
+            ],
+            "scripts": {
+                "parent_setup": "variable.chest_layer_visible = 0.0;"
+            },
+            "textures": {
+                "default": "textures/models/armor/warden1",
+                "enchanted": "textures/misc/enchanted_item_glint"
+            }
+        }
+    }
+}

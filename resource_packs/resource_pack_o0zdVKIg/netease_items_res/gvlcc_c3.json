@@ -1,0 +1,13 @@
+{
+    "format_version": "1.10",
+    "minecraft:item": {
+        "components": {
+            "minecraft:icon": "gvlcc:c3"
+        },
+        "description": {
+            "category": "Equipment",
+            "identifier": "gvlcc:c3",
+            "register_to_create_menu": true
+        }
+    }
+}

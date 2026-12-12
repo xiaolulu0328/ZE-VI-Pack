@@ -1,0 +1,16 @@
+{
+    "format_version": "1.10",
+    "minecraft:item": {
+        "components": {
+            "netease:armor": {
+                "armor_slot": 0,
+                "defense": 5,
+                "enchantment": 0
+            }
+        },
+        "description": {
+            "category": "equipment",
+            "identifier": "gvlcc:d7"
+        }
+    }
+}

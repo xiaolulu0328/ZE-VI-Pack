@@ -1,0 +1,8 @@
+{
+    "ui_defs": [
+        "ui/zec_hud.json",
+        "ui/zec_touch.json",
+        "ui/zec_form.json",
+        "ui/netease_editor_template_namespace.json"
+    ]
+}

@@ -1,0 +1,227 @@
+{
+    "format_version": "1.18.10",
+    "minecraft:entity": {
+        "component_groups": {
+
+        },
+        "components": {
+            "minecraft:balloonable": {
+
+            },
+            "minecraft:breathable": {
+                "breathesAir": true,
+                "breathesLava": true,
+                "breathesSolids": true,
+                "breathesWater": true,
+                "suffocate_time": 0,
+                "total_supply": 15
+            },
+            "minecraft:can_climb": {
+
+            },
+            "minecraft:collision_box": {
+                "height": 0.0,
+                "width": 0.0
+            },
+            "minecraft:conditional_bandwidth_optimization": {
+
+            },
+            "minecraft:health": {
+                "max": 666666,
+                "value": 666666
+            },
+            "minecraft:is_hidden_when_invisible": {
+
+            },
+            "minecraft:movement": {
+                "value": 0.15
+            },
+            "minecraft:persistent": {
+
+            },
+            "minecraft:physics": {
+
+            },
+            "minecraft:pushable": {
+                "is_pushable": true,
+                "is_pushable_by_piston": true
+            },
+            "minecraft:scale": {
+                "value": 1.0
+            },
+            "minecraft:type_family": {
+                "family": [
+                    "panda"
+                ]
+            },
+            "minecraft:variant": {
+                "value": 0
+            }
+        },
+        "description": {
+            "identifier": "gvlcc:skillgrass",
+            "is_experimental": false,
+            "is_spawnable": false,
+            "is_summonable": true
+        },
+        "events": {
+            "minecraft:ageable_grow_up": {
+                "sequence": [
+                    {
+                        "remove": {
+                            "component_groups": [
+                                "minecraft:panda_baby"
+                            ]
+                        }
+                    },
+                    {
+                        "add": {
+                            "component_groups": [
+                                "minecraft:panda_adult"
+                            ]
+                        }
+                    },
+                    {
+                        "add": {
+                            "component_groups": [
+                                "minecraft:panda_playful"
+                            ]
+                        },
+                        "filters": {
+                            "operator": "==",
+                            "subject": "self",
+                            "test": "is_variant",
+                            "value": 3
+                        }
+                    },
+                    {
+                        "add": {
+                            "component_groups": [
+                                "minecraft:panda_aggressive"
+                            ]
+                        },
+                        "filters": {
+                            "operator": "==",
+                            "subject": "self",
+                            "test": "is_variant",
+                            "value": 6
+                        }
+                    }
+                ]
+            },
+            "minecraft:baby_on_calm": {
+                "remove": {
+                    "component_groups": [
+                        "minecraft:baby_scared"
+                    ]
+                }
+            },
+            "minecraft:become_angry": {
+                "add": {
+                    "component_groups": [
+                        "minecraft:panda_angry"
+                    ]
+                }
+            },
+            "minecraft:entity_born": {
+                "add": {
+                    "component_groups": [
+                        "minecraft:panda_baby"
+                    ]
+                }
+            },
+            "minecraft:entity_spawned": {
+                "randomize": [
+                    {
+                        "add": {
+                            "component_groups": [
+                                "minecraft:panda_adult"
+                            ]
+                        },
+                        "weight": 95
+                    },
+                    {
+                        "add": {
+                            "component_groups": [
+                                "minecraft:panda_baby"
+                            ]
+                        },
+                        "weight": 5
+                    }
+                ]
+            },
+            "minecraft:on_calm": {
+                "remove": {
+                    "component_groups": [
+                        "minecraft:panda_angry"
+                    ]
+                }
+            },
+            "minecraft:on_scared": {
+                "add": {
+                    "component_groups": [
+                        "minecraft:baby_scared"
+                    ]
+                }
+            },
+            "minecraft:panda_aggressive": {
+                "add": {
+                    "component_groups": [
+                        "minecraft:panda_aggressive"
+                    ]
+                }
+            },
+            "minecraft:panda_brown": {
+                "add": {
+                    "component_groups": [
+                        "minecraft:panda_brown"
+                    ]
+                }
+            },
+            "minecraft:panda_lazy": {
+                "add": {
+                    "component_groups": [
+                        "minecraft:panda_lazy"
+                    ]
+                }
+            },
+            "minecraft:panda_playful": {
+                "add": {
+                    "component_groups": [
+                        "minecraft:panda_playful"
+                    ]
+                }
+            },
+            "minecraft:panda_weak": {
+                "sequence": [
+                    {
+                        "add": {
+                            "component_groups": [
+                                "minecraft:panda_weak"
+                            ]
+                        }
+                    },
+                    {
+                        "add": {
+                            "component_groups": [
+                                "minecraft:panda_sneezing"
+                            ]
+                        },
+                        "filters": {
+                            "operator": "==",
+                            "test": "has_component",
+                            "value": "minecraft:is_baby"
+                        }
+                    }
+                ]
+            },
+            "minecraft:panda_worried": {
+                "add": {
+                    "component_groups": [
+                        "minecraft:panda_worried"
+                    ]
+                }
+            }
+        }
+    }
+}

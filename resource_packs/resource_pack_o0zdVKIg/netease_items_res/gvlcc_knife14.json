@@ -1,0 +1,11 @@
+{
+    "format_version": "1.10",
+    "minecraft:item": {
+        "components": {
+            "minecraft:icon": "gvlcc:knife14"
+        },
+        "description": {
+            "identifier": "gvlcc:knife14"
+        }
+    }
+}

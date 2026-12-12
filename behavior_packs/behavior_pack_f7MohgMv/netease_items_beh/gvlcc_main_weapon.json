@@ -1,0 +1,13 @@
+{
+	"format_version": "1.10",
+	"minecraft:item": {
+		"description": {
+			"identifier": "gvlcc:main_weapon",
+			"category": "equipment",
+			"custom_item_type": "projectile_item"
+		},
+		"components": {
+			"netease:projectile": "gvlcc:main_weapon"
+		}
+	}
+}

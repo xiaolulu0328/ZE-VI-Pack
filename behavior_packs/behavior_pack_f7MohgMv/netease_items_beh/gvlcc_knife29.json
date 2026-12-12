@@ -1,0 +1,20 @@
+{
+    "format_version": "1.10",
+    "minecraft:item": {
+        "components": {
+            "netease:customtips": {
+                "value": "投稿人：坂柳"
+            },
+            "netease:weapon": {
+                "attack_damage": 100,
+                "enchantment": 0,
+                "type": "sword"
+            }
+        },
+        "description": {
+            "category": "equipment",
+            "custom_item_type": "weapon",
+            "identifier": "gvlcc:knife29"
+        }
+    }
+}

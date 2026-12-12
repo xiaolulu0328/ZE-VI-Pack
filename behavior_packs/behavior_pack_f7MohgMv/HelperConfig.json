@@ -1,0 +1,11 @@
+{
+    "ignore-function-directory": [],
+    "ignore-advancement-directory": [],
+    "space-auto-add": true,
+    "check-data-exists": true,
+    "check-scoreboard-length": true,
+    "json-message-block-preview": true,
+    "json-message-hover-preview": true,
+    "function-reference-preview": true,
+    "file-link-provide": true
+}

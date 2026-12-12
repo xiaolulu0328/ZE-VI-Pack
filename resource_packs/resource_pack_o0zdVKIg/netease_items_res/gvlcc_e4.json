@@ -1,0 +1,13 @@
+{
+    "format_version": "1.10",
+    "minecraft:item": {
+        "components": {
+            "minecraft:icon": "gvlcc:e4"
+        },
+        "description": {
+            "category": "Equipment",
+            "identifier": "gvlcc:e4",
+            "register_to_create_menu": true
+        }
+    }
+}

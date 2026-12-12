@@ -1,0 +1,20 @@
+{
+    "args": [
+        {
+            "name": "Command",
+            "options": [
+                "ze_laba"
+            ],
+            "type": "enum"
+        },
+        {
+            "name": "message",
+            "type": "str"
+        }
+    ],
+    "description": "全服广播（仅管理员）",
+    "format_version": "0.0.1",
+    "name": "ze_laba",
+    "permission_level": "admin",
+    "requires_cheats": true
+}

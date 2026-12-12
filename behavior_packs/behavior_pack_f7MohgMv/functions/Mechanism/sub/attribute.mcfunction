@@ -1,0 +1,16 @@
+execute as @s[scores={level=0}] run effect @s health_boost 999 4 true
+execute as @s[scores={level=1}] run effect @s health_boost 999 5 true
+execute as @s[scores={level=2}] run effect @s health_boost 999 6 true
+execute as @s[scores={level=3}] run effect @s health_boost 999 7 true
+execute as @s[scores={level=4}] run effect @s health_boost 999 8 true
+execute as @s[scores={level=5}] run effect @s health_boost 999 9 true
+execute as @s[scores={level=6}] run effect @s health_boost 999 10 true
+execute as @s[scores={level=7}] run effect @s health_boost 999 11 true
+execute as @s[scores={level=8}] run effect @s health_boost 999 12 true
+execute as @s[scores={level=9}] run effect @s health_boost 999 13 true
+execute as @s[scores={level=10}] run effect @s health_boost 999 14 true
+execute as @s[scores={level=11}] run effect @s health_boost 999 15 true
+execute as @s[scores={level=12}] run effect @s health_boost 999 16 true
+execute as @s[scores={level=13}] run effect @s health_boost 999 17 true
+execute as @s[scores={level=14}] run effect @s health_boost 999 18 true
+execute as @s[scores={level=15..}] run effect @s health_boost 999 19 true

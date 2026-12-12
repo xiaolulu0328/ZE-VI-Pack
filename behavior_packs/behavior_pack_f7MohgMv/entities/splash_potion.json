@@ -1,0 +1,42 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "minecraft:splash_potion",
+      "is_spawnable": false,
+      "is_summonable": true,
+      "is_experimental": false
+    },
+    "components": {
+      "minecraft:collision_box": {
+        "width": 0,
+        "height": 0
+      },
+      "minecraft:projectile": {
+        "on_hit": {
+          "impact_damage": {
+            "damage": 0,
+            "knockback": false,
+            "destroy_on_hit": false
+          },
+          "remove_on_hit": {},
+          "particle_on_hit": {
+            "particle_type": "iconcrack",
+            "num_particles": 6,
+            "on_entity_hit": false,
+            "on_other_hit": false
+          }
+        },
+        "power": 0.00,
+        "gravity": 0.00,
+        "angle_offset": 0.0
+      },
+	    "minecraft:physics": {
+      },
+      "minecraft:pushable": {
+        "is_pushable": false,
+        "is_pushable_by_piston": false
+      }
+    }
+  }
+}

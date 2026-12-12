@@ -1,0 +1,170 @@
+{
+    "args": [
+        {
+            "name": "Command",
+            "options": [
+                "chapter",
+                "difficulty",
+                "chaplock",
+                "difflock"
+            ],
+            "type": "enum"
+        },
+        {
+            "name": "type",
+            "type": "int"
+        }
+    ],
+    "args1": [
+        {
+            "name": "Command",
+            "options": [
+                "ban",
+                "forbid"
+            ],
+            "type": "enum"
+        },
+        {
+            "name": "banPlayer",
+            "type": "target"
+        },
+        {
+            "default": 1,
+            "name": "times",
+            "type": "int"
+        },
+        {
+            "default": "day",
+            "name": "unit",
+            "options": [
+                "second",
+                "minute",
+                "hour",
+                "day",
+                "week",
+                "month",
+                "year"
+            ],
+            "type": "enum"
+        }
+    ],
+    "args2": [
+        {
+            "name": "Command",
+            "options": [
+                "start",
+                "preload",
+                "skilldrop",
+                "gui"
+            ],
+            "type": "enum"
+        }
+    ],
+    "args3": [
+        {
+            "name": "Command",
+            "options": [
+                "music"
+            ],
+            "type": "enum"
+        },
+        {
+            "name": "music",
+            "type": "str"
+        }
+    ],
+    "args4": [
+        {
+            "name": "Command",
+            "options": [
+                "skin"
+            ],
+            "type": "enum"
+        },
+        {
+            "name": "skintype",
+            "options": [
+                "knife",
+                "blackhole"
+            ],
+            "type": "enum"
+        },
+        {
+            "name": "var",
+            "type": "int"
+        }
+    ],
+    "args5": [
+        {
+            "name": "Command",
+            "options": [
+                "forbidzeid",
+                "unforbid"
+            ],
+            "type": "enum"
+        },
+        {
+            "name": "playerZEID",
+            "type": "str"
+        },
+        {
+            "default": 1,
+            "name": "times",
+            "type": "int"
+        },
+        {
+            "default": "day",
+            "name": "unit",
+            "options": [
+                "second",
+                "minute",
+                "hour",
+                "day",
+                "week",
+                "month",
+                "year"
+            ],
+            "type": "enum"
+        }
+    ],
+    "args6": [
+        {
+            "name": "Command",
+            "options": [
+                "zeid"
+            ],
+            "type": "enum"
+        },
+        {
+            "name": "banPlayer",
+            "type": "target"
+        }
+    ],
+    "args7": [
+        {
+            "name": "Command",
+            "options": [
+                "admin"
+            ],
+            "type": "enum"
+        },
+        {
+            "default": "add",
+            "name": "action",
+            "options": [
+                "add",
+                "remove"
+            ],
+            "type": "enum"
+        },
+        {
+            "name": "playerZEID",
+            "type": "str"
+        }
+    ],
+    "description": "Zombies Escape Commands",
+    "format_version": "0.0.1",
+    "name": "zec",
+    "permission_level": "any",
+    "requires_cheats": true
+}

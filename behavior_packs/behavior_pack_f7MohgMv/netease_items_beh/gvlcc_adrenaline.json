@@ -1,0 +1,31 @@
+{
+    "format_version": "1.10",
+    "minecraft:item": {
+        "components": {
+            "minecraft:foil": false,
+            "minecraft:food": {
+                "can_always_eat": true,
+                "effects": [
+                    {
+                        "amplifier": 2,
+                        "chance": 1.0,
+                        "duration": 8,
+                        "name": "speed"
+                    }
+                ],
+                "nutrition": 20
+            },
+            "minecraft:max_stack_size": 64,
+            "minecraft:use_duration": 1.0,
+            "netease:cooldown": {
+                "category": "category",
+                "duration": 1
+            }
+        },
+        "description": {
+            "category": "Equipment",
+            "identifier": "gvlcc:adrenaline",
+            "register_to_create_menu": true
+        }
+    }
+}

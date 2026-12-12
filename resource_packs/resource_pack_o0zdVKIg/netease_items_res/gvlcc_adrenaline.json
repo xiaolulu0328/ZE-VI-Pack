@@ -1,0 +1,13 @@
+{
+    "format_version": "1.10",
+    "minecraft:item": {
+        "components": {
+            "minecraft:icon": "gvlcc:adrenaline"
+        },
+        "description": {
+            "category": "Equipment",
+            "identifier": "gvlcc:adrenaline",
+            "register_to_create_menu": true
+        }
+    }
+}

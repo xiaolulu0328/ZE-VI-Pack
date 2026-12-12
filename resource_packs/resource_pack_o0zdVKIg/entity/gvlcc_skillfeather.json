@@ -1,0 +1,35 @@
+{
+    "format_version": "1.8.0",
+    "minecraft:client_entity": {
+        "description": {
+            "animation_controllers": [
+                {
+                    "move": "controller.animation.bat.move"
+                }
+            ],
+            "animations": {
+                "flying": "animation.bat.flying",
+                "resting": "animation.bat.resting"
+            },
+            "geometry": {
+                "default": "geometry.bat_v2"
+            },
+            "identifier": "gvlcc:skillfeather",
+            "materials": {
+                "default": "bat_v2"
+            },
+            "render_controllers": [
+                "controller.render.bat"
+            ],
+            "scripts": {
+                "scale": "2.0"
+            },
+            "spawn_egg": {
+                "texture": "spawn_egg_bat"
+            },
+            "textures": {
+                "default": "textures/entity/bat_v2"
+            }
+        }
+    }
+}

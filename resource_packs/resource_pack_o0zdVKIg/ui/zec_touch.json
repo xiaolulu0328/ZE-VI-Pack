@@ -1,0 +1,92 @@
+{
+    "touch_button": {
+        "type": "button",
+        "size": [
+            36,
+            36
+        ],
+        "anchor_from": "bottom_right",
+        "anchor_to": "bottom_right",
+        "layer": 3,
+        "is_handle_button_move_event": true,
+        "button_mappings": [],
+        "$pressed_button_name": "button.zec_touch_toggle",
+        "default_control": "default",
+        "hover_control": "hover",
+        "pressed_control": "pressed",
+        "controls": [
+            {
+                "default@zec_touch.touch_img": {
+                    "alpha": 0.85
+                }
+            },
+            {
+                "hover@zec_touch.touch_img": {
+                    "alpha": 1.0
+                }
+            },
+            {
+                "pressed@zec_touch.touch_img": {
+                    "alpha": 0.6
+                }
+            },
+            {
+                "mode_text@zec_touch.label": {
+                    "anchor_from": "top_left",
+                    "anchor_to": "top_left",
+                    "offset": [
+                        "0.0%-206.0px",
+                        "0.0%+8.0px"
+                    ]
+                }
+            }
+        ]
+    },
+    "touch_img": {
+        "type": "image",
+        "size": [
+            28,
+            28
+        ],
+        "texture": "textures/ui/toggle_off",
+        "nineslice_size": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "bilinear": true
+    },
+    "label": {
+        "type": "label",
+        "size": [
+            200,
+            20
+        ],
+        "anchor_from": "top_left",
+        "anchor_to": "top_left",
+        "color": [
+            1,
+            1,
+            1
+        ],
+        "font_type": "smooth",
+        "shadow": true,
+        "text_alignment": "right"
+    },
+    "main": {
+        "type": "screen",
+        "force_render_below": true,
+        "controls": [
+            {
+                "touch_button@zec_touch.touch_button": {
+                    "offset": [
+                        "-25.0%+0.0px",
+                        "-75.0%+0.0px"
+                    ]
+                }
+            }
+        ]
+    },
+    "namespace": "zec_touch"
+}

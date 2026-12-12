@@ -1,0 +1,20 @@
+{
+    "format_version": "1.10",
+    "minecraft:item": {
+        "components": {
+            "netease:customtips": {
+                "value": "Minecraft原始皮肤"
+            },
+            "netease:weapon": {
+                "attack_damage": 100,
+                "enchantment": 0,
+                "type": "sword"
+            }
+        },
+        "description": {
+            "category": "equipment",
+            "custom_item_type": "weapon",
+            "identifier": "gvlcc:knife22"
+        }
+    }
+}

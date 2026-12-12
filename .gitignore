@@ -1,0 +1,13 @@
+# LevelDB 世界编辑器数据（二进制、体积大、随编辑器变动）
+db/
+
+# Python 编译产物
+*.pyc
+__pycache__/
+
+# 临时分析目录
+.diff/
+.zop/
+.tmpzec/
+.docxbuild/
+.dsh-office-*/

@@ -1,0 +1,10 @@
+function Command/Difflock/Baby
+function Command/Difflock/Easy1
+function Command/Difflock/Easy2
+function Command/Difflock/Normal1
+function Command/Difflock/Normal2
+function Command/Difflock/Hard1
+function Command/Difflock/Hard2
+function Command/Difflock/Hell1
+function Command/Difflock/Hell2
+function Command/Difflock/unlock

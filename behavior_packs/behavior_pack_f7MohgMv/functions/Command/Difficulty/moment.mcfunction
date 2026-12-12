@@ -1,0 +1,9 @@
+function Command/Difficulty/Baby
+function Command/Difficulty/Easy1
+function Command/Difficulty/Easy2
+function Command/Difficulty/Normal1
+function Command/Difficulty/Normal2
+function Command/Difficulty/Hard1
+function Command/Difficulty/Hard2
+function Command/Difficulty/Hell1
+function Command/Difficulty/Hell2

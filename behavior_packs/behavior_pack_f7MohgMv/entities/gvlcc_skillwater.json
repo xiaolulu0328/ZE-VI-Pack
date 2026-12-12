@@ -1,0 +1,66 @@
+{
+    "format_version": "1.18.10",
+    "minecraft:entity": {
+        "component_groups": {
+
+        },
+        "components": {
+            "minecraft:balloonable": {
+                "mass": 0.8
+            },
+            "minecraft:breathable": {
+                "breathesAir": true,
+                "breathesLava": true,
+                "breathesSolids": true,
+                "breathesWater": true,
+                "suffocate_time": 0,
+                "total_supply": 15
+            },
+            "minecraft:collision_box": {
+                "height": 0.0,
+                "width": 0.0
+            },
+            "minecraft:conditional_bandwidth_optimization": {
+
+            },
+            "minecraft:health": {
+                "max": 666666,
+                "value": 666666
+            },
+            "minecraft:is_hidden_when_invisible": {
+
+            },
+            "minecraft:movement": {
+                "value": 0.3
+            },
+            "minecraft:persistent": {
+
+            },
+            "minecraft:physics": {
+
+            },
+            "minecraft:pushable": {
+                "is_pushable": true,
+                "is_pushable_by_piston": true
+            },
+            "minecraft:scale": {
+                "value": 1.2
+            },
+            "minecraft:type_family": {
+                "family": [
+                    "wolf",
+                    "mob"
+                ]
+            }
+        },
+        "description": {
+            "identifier": "gvlcc:skillwater",
+            "is_experimental": false,
+            "is_spawnable": false,
+            "is_summonable": true
+        },
+        "events": {
+
+        }
+    }
+}

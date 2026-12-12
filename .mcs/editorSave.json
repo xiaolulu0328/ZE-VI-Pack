@@ -1,0 +1,405 @@
+{
+    "Addon": {
+        "EnchantSetting": {
+            "amplifier": 1
+        },
+        "PackResourceSortData": {
+            "1_gvlcc:blackhole": {
+                "createTime": 1770732692.1158602,
+                "modifyTime": 1770732692.1158602
+            },
+            "1_gvlcc:fire": {
+                "createTime": 1770732692.131987,
+                "modifyTime": 1770732692.131987
+            },
+            "1_gvlcc:firee": {
+                "createTime": 1770732692.131987,
+                "modifyTime": 1770732692.131987
+            },
+            "1_gvlcc:freeze": {
+                "createTime": 1770732692.131987,
+                "modifyTime": 1770732692.131987
+            },
+            "1_gvlcc:grass": {
+                "createTime": 1785988128.8179371,
+                "modifyTime": 1785988128.8179371
+            },
+            "1_gvlcc:grenade": {
+                "createTime": 1770732692.1158602,
+                "modifyTime": 1770732692.1158602
+            },
+            "1_gvlcc:ice": {
+                "createTime": 1770732692.131987,
+                "modifyTime": 1770732692.131987
+            },
+            "1_gvlcc:main_weapon": {
+                "createTime": 1785988128.8179371,
+                "modifyTime": 1785988128.8179371
+            },
+            "1_gvlcc:propice": {
+                "createTime": 1770732692.1158602,
+                "modifyTime": 1770732692.1158602
+            },
+            "1_gvlcc:skillblackhole": {
+                "createTime": 1770732692.1158602,
+                "modifyTime": 1770732692.1158602
+            },
+            "1_gvlcc:skillfeather": {
+                "createTime": 1785988128.8179371,
+                "modifyTime": 1785988128.8179371
+            },
+            "1_gvlcc:skillfire": {
+                "createTime": 1770732692.1158602,
+                "modifyTime": 1770732692.1158602
+            },
+            "1_gvlcc:skillgrass": {
+                "createTime": 1770732692.1158602,
+                "modifyTime": 1770732692.1158602
+            },
+            "1_gvlcc:skillice": {
+                "createTime": 1770732692.1158602,
+                "modifyTime": 1770732692.1158602
+            },
+            "1_gvlcc:skillwater": {
+                "createTime": 1770732692.1158602,
+                "modifyTime": 1770732692.1158602
+            },
+            "1_gvlcc:skillwind": {
+                "createTime": 1770732692.1158602,
+                "modifyTime": 1770732692.1158602
+            },
+            "1_gvlcc:soundexplode": {
+                "createTime": 1770732692.131987,
+                "modifyTime": 1770732692.131987
+            },
+            "1_gvlcc:trident": {
+                "createTime": 1770732692.1158602,
+                "modifyTime": 1770732692.1158602
+            },
+            "1_gvlcc:zombie": {
+                "createTime": 1770732692.131987,
+                "modifyTime": 1770732692.131987
+            },
+            "1_minecraft:arrow": {
+                "createTime": 1770732692.1158602,
+                "modifyTime": 1770732692.1158602
+            },
+            "1_minecraft:egg": {
+                "createTime": 1770732692.1158602,
+                "modifyTime": 1770732692.1158602
+            },
+            "1_minecraft:ender_pearl": {
+                "createTime": 1770732692.1158602,
+                "modifyTime": 1770732692.1158602
+            },
+            "1_minecraft:lingering_potion": {
+                "createTime": 1770732692.131987,
+                "modifyTime": 1770732692.131987
+            },
+            "1_minecraft:snowball": {
+                "createTime": 1770732692.1158602,
+                "modifyTime": 1770732692.1158602
+            },
+            "1_minecraft:splash_potion": {
+                "createTime": 1770732692.131987,
+                "modifyTime": 1770732692.131987
+            },
+            "1_minecraft:thrown_trident": {
+                "createTime": 1770732692.1158602,
+                "modifyTime": 1770732692.1158602
+            },
+            "1_minecraft:wind_charge_projectile": {
+                "createTime": 1785988128.8179371,
+                "modifyTime": 1785988128.8179371
+            },
+            "1_minecraft:xp_bottle": {
+                "createTime": 1770732692.131987,
+                "modifyTime": 1770732692.131987
+            },
+            "2_gvlcc:a1": {
+                "createTime": 1770732692.131987,
+                "modifyTime": 1770732692.131987
+            },
+            "2_gvlcc:a2": {
+                "createTime": 1770732692.131987,
+                "modifyTime": 1770732692.131987
+            },
+            "2_gvlcc:a3": {
+                "createTime": 1770732692.131987,
+                "modifyTime": 1770732692.131987
+            },
+            "2_gvlcc:a4": {
+                "createTime": 1770732692.131987,
+                "modifyTime": 1770732692.131987
+            },
+            "2_gvlcc:adrenaline": {
+                "createTime": 1770732692.131987,
+                "modifyTime": 1770732692.131987
+            },
+            "2_gvlcc:b1": {
+                "createTime": 1770732692.131987,
+                "modifyTime": 1770732692.131987
+            },
+            "2_gvlcc:b2": {
+                "createTime": 1770732692.131987,
+                "modifyTime": 1770732692.131987
+            },
+            "2_gvlcc:b3": {
+                "createTime": 1770732692.131987,
+                "modifyTime": 1770732692.131987
+            },
+            "2_gvlcc:b4": {
+                "createTime": 1770732692.131987,
+                "modifyTime": 1770732692.131987
+            },
+            "2_gvlcc:c1": {
+                "createTime": 1770732692.131987,
+                "modifyTime": 1770732692.131987
+            },
+            "2_gvlcc:c2": {
+                "createTime": 1770732692.131987,
+                "modifyTime": 1770732692.131987
+            },
+            "2_gvlcc:c3": {
+                "createTime": 1770732692.131987,
+                "modifyTime": 1770732692.131987
+            },
+            "2_gvlcc:c4": {
+                "createTime": 1770732692.131987,
+                "modifyTime": 1770732692.131987
+            },
+            "2_gvlcc:d1": {
+                "createTime": 1770732692.131987,
+                "modifyTime": 1770732692.131987
+            },
+            "2_gvlcc:d2": {
+                "createTime": 1770732692.131987,
+                "modifyTime": 1770732692.131987
+            },
+            "2_gvlcc:d3": {
+                "createTime": 1770732692.131987,
+                "modifyTime": 1770732692.131987
+            },
+            "2_gvlcc:d4": {
+                "createTime": 1770732692.131987,
+                "modifyTime": 1770732692.131987
+            },
+            "2_gvlcc:d5": {
+                "createTime": 1770732692.131987,
+                "modifyTime": 1770732692.131987
+            },
+            "2_gvlcc:d6": {
+                "createTime": 1770732692.131987,
+                "modifyTime": 1770732692.131987
+            },
+            "2_gvlcc:d7": {
+                "createTime": 1770732692.131987,
+                "modifyTime": 1770732692.131987
+            },
+            "2_gvlcc:e1": {
+                "createTime": 1770732692.131987,
+                "modifyTime": 1770732692.131987
+            },
+            "2_gvlcc:e2": {
+                "createTime": 1770732692.131987,
+                "modifyTime": 1770732692.131987
+            },
+            "2_gvlcc:e3": {
+                "createTime": 1770732692.131987,
+                "modifyTime": 1770732692.131987
+            },
+            "2_gvlcc:e4": {
+                "createTime": 1770732692.131987,
+                "modifyTime": 1770732692.131987
+            },
+            "2_gvlcc:f1": {
+                "createTime": 1770732692.131987,
+                "modifyTime": 1770735489.0832782
+            },
+            "2_gvlcc:f2": {
+                "createTime": 1770732692.131987,
+                "modifyTime": 1770732692.131987
+            },
+            "2_gvlcc:f3": {
+                "createTime": 1770732692.131987,
+                "modifyTime": 1770732692.131987
+            },
+            "2_gvlcc:f4": {
+                "createTime": 1770732692.131987,
+                "modifyTime": 1770732692.131987
+            },
+            "2_gvlcc:g1": {
+                "createTime": 1797076883.008978,
+                "modifyTime": 1797083019.0672965
+            },
+            "2_gvlcc:g2": {
+                "createTime": 1797077546.911842,
+                "modifyTime": 1797078081.2285588
+            },
+            "2_gvlcc:g3": {
+                "createTime": 1797078112.8745666,
+                "modifyTime": 1797082429.989151
+            },
+            "2_gvlcc:g4": {
+                "createTime": 1797078209.591271,
+                "modifyTime": 1797082445.0299141
+            },
+            "2_gvlcc:item": {
+                "createTime": 1797078102.4924047,
+                "modifyTime": 1797078199.7950454
+            },
+            "2_gvlcc:knife1": {
+                "createTime": 1770732751.4555495,
+                "modifyTime": 1770733581.6514146
+            },
+            "2_gvlcc:knife10": {
+                "createTime": 1770733737.58426,
+                "modifyTime": 1770733752.0662522
+            },
+            "2_gvlcc:knife11": {
+                "createTime": 1770733756.6820185,
+                "modifyTime": 1770733789.7563677
+            },
+            "2_gvlcc:knife12": {
+                "createTime": 1770733796.4303572,
+                "modifyTime": 1770733805.1565325
+            },
+            "2_gvlcc:knife13": {
+                "createTime": 1770733813.8436954,
+                "modifyTime": 1770733834.55968
+            },
+            "2_gvlcc:knife14": {
+                "createTime": 1770733840.0860784,
+                "modifyTime": 1770733846.8301
+            },
+            "2_gvlcc:knife15": {
+                "createTime": 1770733853.886035,
+                "modifyTime": 1770733897.6674926
+            },
+            "2_gvlcc:knife16": {
+                "createTime": 1770733904.6084106,
+                "modifyTime": 1770733912.4367404
+            },
+            "2_gvlcc:knife17": {
+                "createTime": 1770733917.3762531,
+                "modifyTime": 1770733923.4637249
+            },
+            "2_gvlcc:knife18": {
+                "createTime": 1770733929.5192947,
+                "modifyTime": 1770733935.0564365
+            },
+            "2_gvlcc:knife19": {
+                "createTime": 1770733940.4782028,
+                "modifyTime": 1770733952.0923347
+            },
+            "2_gvlcc:knife2": {
+                "createTime": 1770733481.906277,
+                "modifyTime": 1770733570.64725
+            },
+            "2_gvlcc:knife20": {
+                "createTime": 1770733959.412369,
+                "modifyTime": 1770733970.889921
+            },
+            "2_gvlcc:knife21": {
+                "createTime": 1770733977.7063794,
+                "modifyTime": 1770733987.2014635
+            },
+            "2_gvlcc:knife22": {
+                "createTime": 1770733991.7194664,
+                "modifyTime": 1770734000.1403592
+            },
+            "2_gvlcc:knife23": {
+                "createTime": 1770734004.0844524,
+                "modifyTime": 1770734014.3572776
+            },
+            "2_gvlcc:knife24": {
+                "createTime": 1770734017.6974783,
+                "modifyTime": 1770734033.6365225
+            },
+            "2_gvlcc:knife25": {
+                "createTime": 1770734038.5698023,
+                "modifyTime": 1770734063.4261506
+            },
+            "2_gvlcc:knife26": {
+                "createTime": 1770734068.7865257,
+                "modifyTime": 1770734074.9363425
+            },
+            "2_gvlcc:knife27": {
+                "createTime": 1770734081.3127568,
+                "modifyTime": 1770734090.5765724
+            },
+            "2_gvlcc:knife28": {
+                "createTime": 1770734224.0260968,
+                "modifyTime": 1770734241.255334
+            },
+            "2_gvlcc:knife29": {
+                "createTime": 1770734304.6238894,
+                "modifyTime": 1770734338.3394756
+            },
+            "2_gvlcc:knife3": {
+                "createTime": 1770733500.2564275,
+                "modifyTime": 1770733558.7102442
+            },
+            "2_gvlcc:knife30": {
+                "createTime": 1771924324.6957607,
+                "modifyTime": 1771925919.169217
+            },
+            "2_gvlcc:knife4": {
+                "createTime": 1770733589.0114124,
+                "modifyTime": 1770733598.2665043
+            },
+            "2_gvlcc:knife5": {
+                "createTime": 1770733603.8264716,
+                "modifyTime": 1770733610.6062942
+            },
+            "2_gvlcc:knife6": {
+                "createTime": 1770733639.292288,
+                "modifyTime": 1770733655.029282
+            },
+            "2_gvlcc:knife7": {
+                "createTime": 1770733661.93633,
+                "modifyTime": 1770733708.5962012
+            },
+            "2_gvlcc:knife8": {
+                "createTime": 1770733676.9098463,
+                "modifyTime": 1770733704.9161232
+            },
+            "2_gvlcc:knife9": {
+                "createTime": 1770733717.1861188,
+                "modifyTime": 1770733731.3364265
+            },
+            "2_gvlcc:main_weapon": {
+                "createTime": 1785988128.820443,
+                "modifyTime": 1785988128.820443
+            },
+            "32768_sound_definitions": {
+                "createTime": 1770732692.131987,
+                "modifyTime": 1795961992.8249035
+            },
+            "4194304_gvlcc_zec": {
+                "createTime": 1770732692.131987,
+                "modifyTime": 1795703569.1431196
+            },
+            "4194304_gvlcc_zelaba": {
+                "createTime": 1795961910.2276907,
+                "modifyTime": 1795961910.2276907
+            }
+        },
+        "PlayerEffectSetting": {
+            "amplifier": 1,
+            "duration": 10
+        },
+        "PresetInstanceTreeData": []
+    },
+    "UI": {
+        "customPrefabGroupExpand": [],
+        "expandData": {
+            "prefab": {},
+            "screen": {
+                "D:\\MCStudioDownload\\work\\mshcm0328@163.com\\Cpp\\Map\\8d6ebf5a561c4d6faa34b53569e80fff\\resource_packs\\resource_pack_o0zdVKIg\\ui\\zec_hud.json": [
+                    "/main"
+                ]
+            }
+        }
+    }
+}

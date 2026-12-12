@@ -1,0 +1,63 @@
+{
+    "format_version": "1.18.10",
+    "minecraft:entity": {
+        "component_groups": {
+
+        },
+        "components": {
+            "minecraft:balloonable": {
+
+            },
+            "minecraft:breathable": {
+                "breathesAir": true,
+                "breathesLava": true,
+                "breathesSolids": true,
+                "breathesWater": true,
+                "suffocate_time": 0,
+                "total_supply": 15
+            },
+            "minecraft:can_climb": {
+
+            },
+            "minecraft:collision_box": {
+                "height": 0.0,
+                "width": 0.0
+            },
+            "minecraft:conditional_bandwidth_optimization": {
+
+            },
+            "minecraft:health": {
+                "max": 666666,
+                "value": 666666
+            },
+            "minecraft:is_hidden_when_invisible": {
+
+            },
+            "minecraft:movement": {
+                "value": 0.15
+            },
+            "minecraft:persistent": {
+
+            },
+            "minecraft:physics": {
+
+            },
+            "minecraft:pushable": {
+                "is_pushable": true,
+                "is_pushable_by_piston": true
+            },
+            "minecraft:scale": {
+                "value": 1.0
+            },
+            "minecraft:variant": {
+                "value": 0
+            }
+        },
+        "description": {
+            "identifier": "gvlcc:skillfeather",
+            "is_experimental": false,
+            "is_spawnable": false,
+            "is_summonable": true
+        }
+    }
+}

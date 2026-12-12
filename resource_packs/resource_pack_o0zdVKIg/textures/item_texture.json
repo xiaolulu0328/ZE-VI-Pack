@@ -1,0 +1,192 @@
+{
+    "resource_pack_name": "vanilla",
+    "texture_data": {
+        "gvlcc:a1": {
+            "textures": "textures/items/zombie"
+        },
+        "gvlcc:a2": {
+            "textures": "textures/items/zombie"
+        },
+        "gvlcc:a3": {
+            "textures": "textures/items/zombie"
+        },
+        "gvlcc:a4": {
+            "textures": "textures/items/zombie"
+        },
+        "gvlcc:adrenaline": {
+            "textures": "textures/items/adrenaline"
+        },
+        "gvlcc:b1": {
+            "textures": "textures/items/husk"
+        },
+        "gvlcc:b2": {
+            "textures": "textures/items/husk"
+        },
+        "gvlcc:b3": {
+            "textures": "textures/items/husk"
+        },
+        "gvlcc:b4": {
+            "textures": "textures/items/husk"
+        },
+        "gvlcc:c1": {
+            "textures": "textures/items/drowned"
+        },
+        "gvlcc:c2": {
+            "textures": "textures/items/drowned"
+        },
+        "gvlcc:c3": {
+            "textures": "textures/items/drowned"
+        },
+        "gvlcc:c4": {
+            "textures": "textures/items/drowned"
+        },
+        "gvlcc:d1": {
+            "textures": "textures/items/creeper"
+        },
+        "gvlcc:d2": {
+            "textures": "textures/items/creeper"
+        },
+        "gvlcc:d3": {
+            "textures": "textures/items/creeper"
+        },
+        "gvlcc:d4": {
+            "textures": "textures/items/creeper"
+        },
+        "gvlcc:d5": {
+            "textures": "textures/items/creeper"
+        },
+        "gvlcc:d6": {
+            "textures": "textures/items/creeper"
+        },
+        "gvlcc:d7": {
+            "textures": "textures/items/creeper"
+        },
+        "gvlcc:e1": {
+            "textures": "textures/items/wither"
+        },
+        "gvlcc:e2": {
+            "textures": "textures/items/wither"
+        },
+        "gvlcc:e3": {
+            "textures": "textures/items/wither"
+        },
+        "gvlcc:e4": {
+            "textures": "textures/items/wither"
+        },
+        "gvlcc:f1": {
+            "textures": "textures/items/warden"
+        },
+        "gvlcc:f2": {
+            "textures": "textures/items/warden"
+        },
+        "gvlcc:f3": {
+            "textures": "textures/items/warden"
+        },
+        "gvlcc:f4": {
+            "textures": "textures/items/warden"
+        },
+        "gvlcc:g1": {
+            "textures": "textures/items/witch"
+        },
+        "gvlcc:g2": {
+            "textures": "textures/items/witch"
+        },
+        "gvlcc:g3": {
+            "textures": "textures/items/witch"
+        },
+        "gvlcc:g4": {
+            "textures": "textures/items/witch"
+        },
+        "gvlcc:knife1": {
+            "textures": "textures/items/knife/knife1"
+        },
+        "gvlcc:knife10": {
+            "textures": "textures/items/knife/knife10"
+        },
+        "gvlcc:knife11": {
+            "textures": "textures/items/knife/knife11"
+        },
+        "gvlcc:knife12": {
+            "textures": "textures/items/knife/knife12"
+        },
+        "gvlcc:knife13": {
+            "textures": "textures/items/knife/knife13"
+        },
+        "gvlcc:knife14": {
+            "textures": "textures/items/knife/knife14"
+        },
+        "gvlcc:knife15": {
+            "textures": "textures/items/knife/knife15"
+        },
+        "gvlcc:knife16": {
+            "textures": "textures/items/knife/knife16"
+        },
+        "gvlcc:knife17": {
+            "textures": "textures/items/knife/knife17"
+        },
+        "gvlcc:knife18": {
+            "textures": "textures/items/knife/knife18"
+        },
+        "gvlcc:knife19": {
+            "textures": "textures/items/knife/knife19"
+        },
+        "gvlcc:knife2": {
+            "textures": "textures/items/knife/knife2"
+        },
+        "gvlcc:knife20": {
+            "textures": "textures/items/knife/knife20"
+        },
+        "gvlcc:knife21": {
+            "textures": "textures/items/knife/knife21"
+        },
+        "gvlcc:knife22": {
+            "textures": "textures/items/knife/knife22"
+        },
+        "gvlcc:knife23": {
+            "textures": "textures/items/knife/knife23"
+        },
+        "gvlcc:knife24": {
+            "textures": "textures/items/knife/knife24"
+        },
+        "gvlcc:knife25": {
+            "textures": "textures/items/knife/knife25"
+        },
+        "gvlcc:knife26": {
+            "textures": "textures/items/knife/knife26"
+        },
+        "gvlcc:knife27": {
+            "textures": "textures/items/knife/knife27"
+        },
+        "gvlcc:knife28": {
+            "textures": "textures/items/knife/knife28"
+        },
+        "gvlcc:knife29": {
+            "textures": "textures/items/knife/knife29"
+        },
+        "gvlcc:knife3": {
+            "textures": "textures/items/knife/knife3"
+        },
+        "gvlcc:knife4": {
+            "textures": "textures/items/knife/knife4"
+        },
+        "gvlcc:knife5": {
+            "textures": "textures/items/knife/knife5"
+        },
+        "gvlcc:knife6": {
+            "textures": "textures/items/knife/knife6"
+        },
+        "gvlcc:knife7": {
+            "textures": "textures/items/knife/knife7"
+        },
+        "gvlcc:knife8": {
+            "textures": "textures/items/knife/knife8"
+        },
+        "gvlcc:knife9": {
+            "textures": "textures/items/knife/knife9"
+        },
+        "gvlcc:main_weapon": {
+            "textures": "textures/items/gvlcc_main_weapon"
+        }
+    },
+    "texture_name": "atlas.items"
+}

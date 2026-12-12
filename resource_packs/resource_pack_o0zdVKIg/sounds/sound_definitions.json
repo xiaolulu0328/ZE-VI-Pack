@@ -1,0 +1,34 @@
+{
+    "dy_load_list": [
+        "sounds/ZE/AT"
+    ],
+    "format_version": "1.14.0",
+    "sound_definitions": {
+        "music.at.animation": {
+            "category": "music",
+            "max_distance": 9999999.0,
+            "min_distance": 0.0,
+            "sounds": [
+                {
+                    "load_on_low_memory": true,
+                    "name": "sounds/ZE/AT",
+                    "stream": true,
+                    "volume": 1.0
+                }
+            ]
+        },
+        "ui.toast.challenge_complete": {
+            "category": "ui",
+            "max_distance": 9999999.0,
+            "min_distance": 0.0,
+            "sounds": [
+                {
+                    "load_on_low_memory": true,
+                    "name": "sounds/ZE/ui-toast-challenge_complete-1",
+                    "stream": true,
+                    "volume": 1.0
+                }
+            ]
+        }
+    }
+}

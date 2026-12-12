@@ -1,0 +1,85 @@
+{
+    "hud_label": {
+        "type": "label",
+        "anchor_from": "bottom_left",
+        "anchor_to": "bottom_left",
+        "color": [
+            1,
+            1,
+            1
+        ],
+        "font_type": "smooth",
+        "shadow": true,
+        "text": "",
+        "text_alignment": "left"
+    },
+    "settings_button": {
+        "type": "button",
+        "size": [
+            20,
+            20
+        ],
+        "anchor_from": "bottom_left",
+        "anchor_to": "bottom_left",
+        "layer": 3,
+        "$pressed_button_name": "button.zec_hud_settings",
+        "default_control": "default",
+        "hover_control": "hover",
+        "pressed_control": "pressed",
+        "controls": [
+            {
+                "default@zec_hud.settings_img": {
+                    "alpha": 0.85
+                }
+            },
+            {
+                "hover@zec_hud.settings_img": {
+                    "alpha": 1.0
+                }
+            },
+            {
+                "pressed@zec_hud.settings_img": {
+                    "alpha": 0.6
+                }
+            }
+        ]
+    },
+    "settings_img": {
+        "type": "image",
+        "size": [
+            14,
+            14
+        ],
+        "texture": "textures/ui/gear",
+        "nineslice_size": [
+            0,
+            0,
+            0,
+            0
+        ],
+        "bilinear": true
+    },
+    "main": {
+        "type": "screen",
+        "force_render_below": true,
+        "controls": [
+            {
+                "hud@zec_hud.hud_label": {
+                    "offset": [
+                        10,
+                        -10
+                    ]
+                }
+            },
+            {
+                "settings_button@zec_hud.settings_button": {
+                    "offset": [
+                        130,
+                        -4
+                    ]
+                }
+            }
+        ]
+    },
+    "namespace": "zec_hud"
+}

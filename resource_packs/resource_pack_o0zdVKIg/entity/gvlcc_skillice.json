@@ -1,0 +1,37 @@
+{
+    "format_version": "1.10.0",
+    "minecraft:client_entity": {
+        "description": {
+            "animations": {
+                "setup": "animation.pig.setup.v1.0"
+            },
+            "geometry": {
+                "default": "geometry.pig"
+            },
+            "identifier": "gvlcc:skillice",
+            "materials": {
+                "default": "pig"
+            },
+            "render_controllers": [
+                "controller.render.pig"
+            ],
+            "scripts": {
+                "animate": [
+                    "setup",
+                    {
+                        "walk": "query.modified_move_speed"
+                    },
+                    "look_at_target"
+                ]
+            },
+            "spawn_egg": {
+                "texture": "spawn_egg",
+                "texture_index": 2
+            },
+            "textures": {
+                "default": "textures/entity/pig/pig",
+                "saddled": "textures/entity/pig/pig_saddle"
+            }
+        }
+    }
+}
