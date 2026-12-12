@@ -11,11 +11,10 @@
                 "enchanted": "armor_enchanted"
             },
             "render_controllers": [
-                "geometry.default"
+                "controller.render.armor"
             ],
             "scripts": {
-                "scale": "1.1",
-                "parent_setup": "variable.chest_layer_visible = 0.0;"
+                "parent_setup": "variable.helmet_layer_visible = 0.0;"
             },
             "textures": {
                 "default": "textures/models/armor/witch3",

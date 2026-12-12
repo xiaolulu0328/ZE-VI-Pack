@@ -14,7 +14,7 @@
                 "controller.render.armor"
             ],
             "scripts": {
-                "parent_setup": "variable.chest_layer_visible = 0.0;"
+                "parent_setup": "variable.boot_layer_visible = 0.0;"
             },
             "textures": {
                 "default": "textures/models/armor/witch1",
