@@ -14,6 +14,21 @@ REFRESH_EVERY = 3
 SEP = u' §8| §r'
 
 
+def _RefreshEvery():
+    # 兜底：REFRESH_EVERY 若被改成 None / 0 / 非数字，取模会抛
+    # TypeError: unsupported operand type(s) for %: 'int' and 'NoneType'
+    # 或 ZeroDivisionError，每帧刷屏。这里统一夹到 [1, 60]。
+    try:
+        v = int(REFRESH_EVERY)
+    except (TypeError, ValueError):
+        return 3
+    if v < 1:
+        return 1
+    if v > 60:
+        return 60
+    return v
+
+
 class ZecHudScreen(ScreenNode):
     def __init__(self, namespace, name, param):
         ScreenNode.__init__(self, namespace, name, param)
@@ -95,7 +110,7 @@ class ZecHudScreen(ScreenNode):
 
     def Update(self):
         self._tick += 1
-        if self._tick % REFRESH_EVERY:
+        if self._tick % _RefreshEvery():
             return
 
         parts = []
