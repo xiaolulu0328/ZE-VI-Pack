@@ -4,271 +4,82 @@
         {
             "bones": [
                 {
-                    "name": "helmet",
-                    "pivot": [
-                        0,
-                        24,
-                        0
-                    ]
-                },
-                {
                     "cubes": [
                         {
+                            "inflate": 1,
                             "origin": [
-                                -4,
+                                -4.5,
                                 24,
                                 -4
                             ],
                             "size": [
-                                8,
-                                10,
-                                8
+                                8.5,
+                                8.5,
+                                8.5
                             ],
                             "uv": [
                                 0,
                                 0
-                            ]
-                        }
-                    ],
-                    "name": "head",
-                    "pivot": [
-                        0,
-                        24,
-                        0
-                    ]
-                },
-                {
-                    "cubes": [
-                        {
-                            "inflate": 0.5,
-                            "origin": [
-                                -4,
-                                24,
-                                -4
-                            ],
-                            "size": [
-                                8,
-                                10,
-                                8
-                            ],
-                            "uv": [
-                                32,
-                                0
-                            ]
-                        }
-                    ],
-                    "name": "helmet2",
-                    "parent": "head",
-                    "pivot": [
-                        0,
-                        24,
-                        0
-                    ]
-                },
-                {
-                    "cubes": [
-                        {
-                            "inflate": 0.1,
-                            "origin": [
-                                -8,
-                                16,
-                                -6
-                            ],
-                            "size": [
-                                16,
-                                16,
-                                1
-                            ],
-                            "uv": [
-                                30,
-                                47
-                            ]
-                        }
-                    ],
-                    "name": "brim",
-                    "parent": "head",
-                    "pivot": [
-                        0,
-                        24,
-                        0
-                    ]
-                },
-                {
-                    "cubes": [
-                        {
-                            "origin": [
-                                -1,
-                                23,
-                                -6
-                            ],
-                            "size": [
-                                2,
-                                4,
-                                2
-                            ],
-                            "uv": [
-                                24,
-                                0
-                            ]
-                        }
-                    ],
-                    "name": "nose",
-                    "parent": "head",
-                    "pivot": [
-                        0,
-                        26,
-                        0
-                    ]
-                },
-                {
-                    "cubes": [
-                        {
-                            "origin": [
-                                -5,
-                                32.05,
-                                -5
-                            ],
-                            "size": [
-                                10,
-                                2,
-                                10
-                            ],
-                            "uv": [
-                                0,
-                                64
                             ]
                         }
                     ],
                     "name": "hat",
-                    "parent": "head",
                     "pivot": [
-                        -5,
-                        32.03125,
-                        -5
+                        0,
+                        24,
+                        0
                     ]
                 },
                 {
                     "cubes": [
                         {
+                            "inflate": 1,
                             "origin": [
-                                -3.25,
-                                33.5,
-                                -3
+                                -12.5,
+                                29,
+                                1
                             ],
                             "size": [
-                                7,
-                                4,
-                                7
+                                6.5,
+                                7.5,
+                                0
                             ],
                             "uv": [
-                                0,
-                                76
+                                35,
+                                7
+                            ]
+                        },
+                        {
+                            "inflate": 1,
+                            "origin": [
+                                5.5,
+                                29,
+                                1
+                            ],
+                            "size": [
+                                6.5,
+                                7.5,
+                                0
+                            ],
+                            "uv": [
+                                47,
+                                7
                             ]
                         }
                     ],
-                    "name": "hat2",
+                    "name": "bone",
                     "parent": "hat",
                     "pivot": [
-                        1.75,
-                        32,
-                        2
-                    ],
-                    "rotation": [
-                        -3,
                         0,
-                        1.5
+                        10,
+                        0
                     ]
                 },
                 {
-                    "cubes": [
-                        {
-                            "origin": [
-                                -1.5,
-                                36.5,
-                                -1
-                            ],
-                            "size": [
-                                4,
-                                4,
-                                4
-                            ],
-                            "uv": [
-                                0,
-                                87
-                            ]
-                        }
-                    ],
-                    "name": "hat3",
-                    "parent": "hat2",
-                    "pivot": [
-                        1.75,
-                        35,
-                        2
-                    ],
-                    "rotation": [
-                        -6,
-                        0,
-                        3
-                    ]
-                },
-                {
-                    "cubes": [
-                        {
-                            "inflate": 0.25,
-                            "origin": [
-                                0.25,
-                                40,
-                                1
-                            ],
-                            "size": [
-                                1,
-                                2,
-                                1
-                            ],
-                            "uv": [
-                                0,
-                                95
-                            ]
-                        }
-                    ],
-                    "name": "hat4",
-                    "parent": "hat3",
-                    "pivot": [
-                        1.75,
-                        38,
-                        2
-                    ],
-                    "rotation": [
-                        -12,
-                        0,
-                        6
-                    ]
-                },
-                {
-                    "cubes": [
-                        {
-                            "inflate": -0.25,
-                            "origin": [
-                                0,
-                                25,
-                                -6.75
-                            ],
-                            "size": [
-                                1,
-                                1,
-                                1
-                            ],
-                            "uv": [
-                                0,
-                                0
-                            ]
-                        }
-                    ],
-                    "name": "nose2",
-                    "parent": "head",
+                    "name": "helmet",
                     "pivot": [
                         0,
-                        0,
+                        24,
                         0
                     ]
                 }
@@ -277,10 +88,10 @@
                 "identifier": "geometry.warden_helmet",
                 "texture_height": 32,
                 "texture_width": 64,
-                "visible_bounds_height": 4,
+                "visible_bounds_height": 3,
                 "visible_bounds_offset": [
                     0,
-                    2,
+                    1.5,
                     0
                 ],
                 "visible_bounds_width": 3

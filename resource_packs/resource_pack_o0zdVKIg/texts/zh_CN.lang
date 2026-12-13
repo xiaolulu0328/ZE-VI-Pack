@@ -19,6 +19,7 @@ potion.damageBoost.splash.name=神器 火
 potion.slowFalling.splash.name=神器 羽
 potion.poison.splash.name=神器 草
 potion.oozing.splash.name=技能 分生
+potion.regeneration.splash.name=技能 滞留
 item.trident.name=技能 缴械
 item.wind_charge.name=神器 草-草球
 entity.gvlcc:fire.name=燃烧瓶

@@ -2431,6 +2431,19 @@ class ZE_LU_serverSystem(serverApi.GetServerSystemCls()):
     @Listen('ServerBlockUseEvent')
     def ServerBlockUseEvent(self, args):
         args["cancel"] = True
+
+    #禁指令
+    @Listen('CommandEvent')
+    def CommandEvent(self, args):
+        print 'CommandEvent'
+        uid = CF.CreateHttp(levelId).GetPlayerUid(args['entityId'])
+        if self._IsAdmin(uid, args['entityId']):
+            return
+
+        elif serverApi.GetEngineCompFactory().CreateGame(levelId).GetGameRulesInfoServer()['cheat_info']['command_blocks_enabled']:    
+            if not args['command'].startswith('/zec'):
+                CF.CreateMsg(args['entityId']).NotifyOneMessage(args['entityId'],"[§c反作弊§r] §c指令已禁用")
+                args['cancel'] = True
     
     #禁魔法指令
     @Listen('ClientLoadAddonsFinishServerEvent')

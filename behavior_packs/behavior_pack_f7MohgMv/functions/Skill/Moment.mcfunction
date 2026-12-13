@@ -9,6 +9,7 @@ execute as @a[hasitem={item=splash_potion,location=slot.weapon.mainhand,data=16}
 execute as @a[hasitem={item=splash_potion,location=slot.weapon.mainhand,data=18}] at @s run function Skill/Find
 execute as @a[hasitem={item=splash_potion,location=slot.weapon.mainhand,data=11}] at @s run function Skill/Find
 execute as @a[hasitem={item=splash_potion,location=slot.weapon.mainhand,data=8}] at @s run function Skill/Find
+execute as @a[hasitem={item=splash_potion,location=slot.weapon.mainhand,data=30}] at @s run function Skill/Find
 execute as @a[hasitem={item=diamond,location=slot.hotbar,slot=8}] at @s run function Skill/Find
 clear @a diamond
 kill @e[type=splash_potion]
@@ -22,6 +23,8 @@ replaceitem entity @a[scores={cd=0,zombie=1}] slot.hotbar 8 splash_potion 1 16 {
 replaceitem entity @a[scores={cd=0,zombie=2}] slot.hotbar 8 splash_potion 1 18 {"minecraft:item_lock":{"mode":"lock_in_slot"}}
 replaceitem entity @a[scores={cd=0,zombie=3}] slot.hotbar 8 trident 1 0 {"minecraft:item_lock":{"mode":"lock_in_slot"}}
 replaceitem entity @a[scores={cd=0,zombie=4}] slot.hotbar 8 splash_potion 1 11 {"minecraft:item_lock":{"mode":"lock_in_slot"}}
+replaceitem entity @a[scores={cd=0,zombie=5}] slot.hotbar 8 splash_potion 1 30 {"minecraft:item_lock":{"mode":"lock_in_slot"}}
+
 replaceitem entity @a[scores={cd=0,zombie=-1}] slot.hotbar 8 splash_potion 1 8 {"minecraft:item_lock":{"mode":"lock_in_slot"}}
 replaceitem entity @a[scores={cd=0,zombie=-2}] slot.hotbar 8 bow 1 1000 {"minecraft:item_lock":{"mode":"lock_in_slot"}}
 
@@ -58,6 +61,8 @@ execute as @e[tag=wind,c=1] at @s run function Skill/Humans/wind/windv
 execute as @e[scores={skill=5}] at @s run function Skill/Humans/fire/firev
 #凋零护盾
 execute as @e[tag=barrier,c=1] at @s run function Skill/Zombies/wither/witherv
+#女巫效果云
+execute as @e[name=area_effect_cloud] at @s run function Skill/Zombies/witch/witchv
 
 #技能实体固定
 execute as @e[type=gvlcc:blackhole] at @s run tp ~~~
@@ -76,7 +81,6 @@ execute as @a[scores={cd=441..500,zombie=4,creeper=0}] at @s run title @a[r=9,sc
 execute as @a[scores={cd=441..500,zombie=4,creeper=0}] at @s run title @a[r=4,scores={player=1}] actionbar §c▲危险！！！处于高压苦力怕高爆致死范围内！！！快逃开！！！▲
 execute as @a[scores={cd=441..500,zombie=4}] at @s run title @a[r=7,rm=6,scores={player=1}] actionbar §a
 scoreboard players add @a[scores={zombie=4}] creeper 0
-
 
 #神器运行
 execute as @e[type=gvlcc:skillice] at @s as @p[scores={player=1,skill=0},r=2] at @s run title @a subtitle §9@p §b获得神器 §d冰

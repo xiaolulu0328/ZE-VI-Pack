@@ -426,7 +426,7 @@ class ZE_LU_clientSystem(clientApi.GetClientSystemCls()):
             return
         self._pingSentAt = self._Now()
         self._pingTries += 1
-        print '[zec] ping send tries={} backs={} ms={}'.format(self._pingTries, self._pingBacks, self._pingMs)
+        # print '[zec] ping send tries={} backs={} ms={}'.format(self._pingTries, self._pingBacks, self._pingMs)
         try:
             # 借现有 ClientEvent/ServerEvent 总线：服务端 ZecPingPong 原样回送时间戳
             self.CallServer('ZecPingPong', {'t': self._pingSentAt})
@@ -436,7 +436,7 @@ class ZE_LU_clientSystem(clientApi.GetClientSystemCls()):
     def ZecPingBack(self, data):
         # 服务端回包：算出往返时间
         self._pingBacks += 1
-        print '[zec] ping back backs={} data={}'.format(self._pingBacks, data)
+        # print '[zec] ping back backs={} data={}'.format(self._pingBacks, data)
         try:
             sentAt = float(data.get('t', 0))
         except Exception:

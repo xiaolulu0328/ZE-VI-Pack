@@ -1,0 +1,27 @@
+tp @s ~ ~ ~
+
+particle minecraft:mobspell_emitter ~ ~-249.5 ~
+particle minecraft:mobspell_emitter ~1 ~-249.5 ~
+particle minecraft:mobspell_emitter ~2 ~-429.5 ~
+particle minecraft:mobspell_emitter ~3 ~-429.5 ~
+particle minecraft:mobspell_emitter ~4 ~-429.5 ~
+particle minecraft:mobspell_emitter ~ ~-249.5 ~1
+particle minecraft:mobspell_emitter ~ ~-249.5 ~2
+particle minecraft:mobspell_emitter ~ ~-249.5 ~3
+particle minecraft:mobspell_emitter ~ ~-249.5 ~4
+particle minecraft:mobspell_emitter ~1 ~-249.5 ~1
+particle minecraft:mobspell_emitter ~1 ~-249.5 ~2
+particle minecraft:mobspell_emitter ~1 ~-249.5 ~3
+particle minecraft:mobspell_emitter ~1 ~-249.5 ~4
+particle minecraft:mobspell_emitter ~2 ~-249.5 ~1
+particle minecraft:mobspell_emitter ~2 ~-249.5 ~2
+particle minecraft:mobspell_emitter ~2 ~-249.5 ~3
+particle minecraft:mobspell_emitter ~2 ~-249.5 ~4
+particle minecraft:mobspell_emitter ~3 ~-249.5 ~1
+particle minecraft:mobspell_emitter ~3 ~-249.5 ~2
+particle minecraft:mobspell_emitter ~3 ~-249.5 ~3
+particle minecraft:mobspell_emitter ~3 ~-249.5 ~4
+particle minecraft:mobspell_emitter ~4 ~-249.5 ~1
+particle minecraft:mobspell_emitter ~4 ~-249.5 ~2
+particle minecraft:mobspell_emitter ~4 ~-249.5 ~3
+particle minecraft:mobspell_emitter ~4 ~-249.5 ~4

@@ -20,10 +20,6 @@
 					]
 				},
 				{
-					"name": "helmet",
-					"pivot": [0, 24, 0]
-				},
-				{
 					"name": "nose",
 					"parent": "hat",
 					"pivot": [-0.3, 25, -1],
@@ -35,37 +31,41 @@
 				{
 					"name": "witch_hat",
 					"parent": "nose",
-					"pivot": [-5, 32, -4],
+					"pivot": [-5.3, 32, -4],
 					"cubes": [
-						{"origin": [-5, 32.05, -5], "size": [10, 2, 11], "inflate": 1, "uv": [0, 64]}
+						{"origin": [-5.3, 32.05, -5], "size": [10, 2, 10], "inflate": 1, "uv": [0, 64]}
 					]
 				},
 				{
 					"name": "witch_hat2",
 					"parent": "witch_hat",
-					"pivot": [1.75, 32, 3],
+					"pivot": [1.45, 32, 3],
 					"rotation": [-3, 0, 1.5],
 					"cubes": [
-						{"origin": [-3.25, 33.5, -3], "size": [7, 4, 8], "inflate": 1, "uv": [0, 76]}
+						{"origin": [-3.55, 33.5, -3], "size": [7, 4, 7], "inflate": 1, "uv": [0, 76]}
 					]
 				},
 				{
 					"name": "witch_hat3",
 					"parent": "witch_hat2",
-					"pivot": [1.75, 35, 3],
+					"pivot": [1.45, 35, 3],
 					"rotation": [-6, 0, 3],
 					"cubes": [
-						{"origin": [-1.5, 36.5, -1], "size": [4, 4, 5], "inflate": 1, "uv": [0, 87]}
+						{"origin": [-1.8, 36.5, -1], "size": [4, 4, 4], "inflate": 1, "uv": [0, 87]}
 					]
 				},
 				{
 					"name": "witch_hat4",
 					"parent": "witch_hat3",
-					"pivot": [1.75, 38, 3],
+					"pivot": [1.45, 38, 3],
 					"rotation": [-12, 0, 6],
 					"cubes": [
-						{"origin": [0.25, 40, 1], "size": [1, 2, 2], "inflate": 1, "uv": [0, 95]}
+						{"origin": [-0.05, 40, 1], "size": [1, 2, 1], "inflate": 1, "uv": [0, 95]}
 					]
+				},
+				{
+					"name": "helmet",
+					"pivot": [0, 24, 0]
 				}
 			]
 		}
