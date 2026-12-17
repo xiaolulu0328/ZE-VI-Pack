@@ -1,27 +1,7 @@
 tp @s ~ ~ ~
 
-particle minecraft:mobspell_emitter ~ ~-249.5 ~
-particle minecraft:mobspell_emitter ~1 ~-249.5 ~
-particle minecraft:mobspell_emitter ~2 ~-429.5 ~
-particle minecraft:mobspell_emitter ~3 ~-429.5 ~
-particle minecraft:mobspell_emitter ~4 ~-429.5 ~
-particle minecraft:mobspell_emitter ~ ~-249.5 ~1
-particle minecraft:mobspell_emitter ~ ~-249.5 ~2
-particle minecraft:mobspell_emitter ~ ~-249.5 ~3
-particle minecraft:mobspell_emitter ~ ~-249.5 ~4
-particle minecraft:mobspell_emitter ~1 ~-249.5 ~1
-particle minecraft:mobspell_emitter ~1 ~-249.5 ~2
-particle minecraft:mobspell_emitter ~1 ~-249.5 ~3
-particle minecraft:mobspell_emitter ~1 ~-249.5 ~4
-particle minecraft:mobspell_emitter ~2 ~-249.5 ~1
-particle minecraft:mobspell_emitter ~2 ~-249.5 ~2
-particle minecraft:mobspell_emitter ~2 ~-249.5 ~3
-particle minecraft:mobspell_emitter ~2 ~-249.5 ~4
-particle minecraft:mobspell_emitter ~3 ~-249.5 ~1
-particle minecraft:mobspell_emitter ~3 ~-249.5 ~2
-particle minecraft:mobspell_emitter ~3 ~-249.5 ~3
-particle minecraft:mobspell_emitter ~3 ~-249.5 ~4
-particle minecraft:mobspell_emitter ~4 ~-249.5 ~1
-particle minecraft:mobspell_emitter ~4 ~-249.5 ~2
-particle minecraft:mobspell_emitter ~4 ~-249.5 ~3
-particle minecraft:mobspell_emitter ~4 ~-249.5 ~4
+execute positioned ~ ~-250 ~ run effect @a[scores={player=2},r=3] regeneration 7 1 true
+execute positioned ~ ~-250 ~ run effect @a[scores={player=2},r=3] speed 7 0 true
+
+scoreboard players add @s tempc 1
+kill @s[scores={tempc=200..}]

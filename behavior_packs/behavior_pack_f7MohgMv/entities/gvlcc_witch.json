@@ -1,0 +1,52 @@
+{
+    "format_version": "1.12.0",
+    "minecraft:entity": {
+        "component_groups": {
+
+        },
+        "components": {
+            "minecraft:collision_box": {
+                "height": 0.25,
+                "width": 0.25
+            },
+            "minecraft:physics": {
+
+            },
+            "minecraft:projectile": {
+                "angle_offset": -20.0,
+                "gravity": 0.05,
+                "hit_sound": "glass",
+                "on_hit": {
+                    "douse_fire": {
+
+                    },
+                    "remove_on_hit": {
+
+                    },
+                    "spawn_aoe_cloud": {
+                        "affect_owner": true,
+                        "duration": 10,
+                        "potion": 30,
+                        "radius": 4.0,
+                        "radius_on_use": 0,
+                        "reapplication_delay": 20
+                    }
+                },
+                "power": 0.05
+            },
+            "minecraft:pushable": {
+                "is_pushable": false,
+                "is_pushable_by_piston": false
+            }
+        },
+        "description": {
+            "identifier": "gvlcc:witch",
+            "is_experimental": false,
+            "is_spawnable": false,
+            "is_summonable": true
+        },
+        "events": {
+
+        }
+    }
+}

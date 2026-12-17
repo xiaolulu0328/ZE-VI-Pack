@@ -115,6 +115,11 @@ replaceitem entity @a[scores={player=2,zombie=4,creeper=0,cd=440..499}] slot.arm
 replaceitem entity @a[scores={player=2,zombie=4}] slot.armor.legs 0 gvlcc:d3
 replaceitem entity @a[scores={player=2,zombie=4}] slot.armor.feet 0 gvlcc:d4
 
+replaceitem entity @a[scores={player=2,zombie=5}] slot.armor.head 0 gvlcc:g1
+replaceitem entity @a[scores={player=2,zombie=5}] slot.armor.chest 0 gvlcc:g2
+replaceitem entity @a[scores={player=2,zombie=5}] slot.armor.legs 0 gvlcc:g3
+replaceitem entity @a[scores={player=2,zombie=5}] slot.armor.feet 0 gvlcc:g4
+
 replaceitem entity @a[scores={player=2,zombie=-1}] slot.armor.head 0 gvlcc:e1
 replaceitem entity @a[scores={player=2,zombie=-1}] slot.armor.chest 0 gvlcc:e2
 replaceitem entity @a[scores={player=2,zombie=-1}] slot.armor.legs 0 gvlcc:e3

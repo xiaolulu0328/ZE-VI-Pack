@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 from common.mod import Mod
-from config import ModName
+from LUScripts.Public.config import ModName
 import server.extraServerApi as serverApi
 import client.extraClientApi as clientApi
 @Mod.Binding(name = ModName, version ='0.0.1')
@@ -17,7 +17,7 @@ class Main(object):
         # 可拖动按钮模块（方案 A：沿用官方命名，多模组共享实例互相避让）
         if not clientApi.GetSystem('sevenstarsDraggableButton', 'DraggableButtonClient'):
             clientApi.RegisterSystem('sevenstarsDraggableButton', 'DraggableButtonClient',
-                                     ModName + '.draggableButton.DraggableButtonClient')
+                                     ModName + '.Public.draggableButton.DraggableButtonClient')
     @Mod.DestroyClient()
     def ClientDestroy(self):
         pass
