@@ -141,3 +141,14 @@ TOUCH_MODE_DEFAULT = False   # 默认准星模式（关闭时是准星）
 TOUCH_MODE_LOCK = False
 # 切换按钮默认是否显示（可在设置表单里隐藏，状态随 HUD 开关一起落盘）
 TOUCH_VISIBLE_DEFAULT = True
+
+# ===== 经验瓶子弹判伤（移植自旧 ZeProjectileScript）=====
+XP_BOTTLE_TYPE = 'minecraft:xp_bottle'
+# 判伤目标：最近的人类玩家（player=2 = 人类）
+XP_BOTTLE_TARGET_SELECTOR = '@p[scores={player=2}]'
+# 命中阈值：目标（脚上方 1 格）到子弹本 tick 位移线段的最短距离 <= 该值判定命中
+XP_BOTTLE_HIT_RADIUS = 0.85
+# 命中伤害（点）
+XP_BOTTLE_DAMAGE = 5
+# 记录子弹上一帧位置的 ExtraData 键（沿用旧脚本的写法）
+XP_BOTTLE_OLD_POS_KEY = 'oldpos'

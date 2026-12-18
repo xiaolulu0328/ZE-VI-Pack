@@ -39,10 +39,9 @@
 | 行为包 module uuid | `70f80d54-…` | `8cf46771-c822-4765-8668-825723c1c82e` |
 | 资源包 header uuid | `947f5cdb-…` | `d28ca4f2-583a-47f5-802e-8d4b29f5859a` |
 | 资源包 module uuid | `246db82d-…` | `068a4be0-d322-476a-bf4a-87d138a113bb` |
-| 版本号 | `0.0.1` | `0.0.2` |
+| 版本号 | `5.5.0` | `6.0.0` |
 | `min_engine_version` | `1.18.0` | **`1.21.0`** |
 | `format_version` | 1 | 2 |
-| 描述 | 「谦让之竞技梦想制作」 | 空 |
 | `modMain.py` 的 `@Mod.Binding(version=…)` | `0.0.1` | `0.0.1`（**未跟清单一起升到 0.0.2**，暂未观察到此不一致的影响） |
 
 `world_behavior_packs.json` / `world_resource_packs.json` 已同步换成新 `pack_id` + `0.0.2`。**两包 UUID 全换**：老存档里旧包仍在，升级时会出现新旧包并存，需要先移除旧包。

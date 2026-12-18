@@ -15,6 +15,7 @@ from LUScripts.Server.lobby.forbidlist import ForbidListMixin
 from LUScripts.Server.lobby.opconfig import OpConfigMixin
 from LUScripts.Server.lobby.broadcast import BroadcastMixin
 from LUScripts.Server.commands import CommandMixin
+from LUScripts.Server.projectile import ProjectileMixin
 
 eventList = []
 def Listen(funcOrStr=None, EN=serverApi.GetEngineNamespace(), ESN=serverApi.GetEngineSystemName(), priority=0):
@@ -23,7 +24,7 @@ def Listen(funcOrStr=None, EN=serverApi.GetEngineNamespace(), ESN=serverApi.GetE
         return func
     return binder(funcOrStr)if callable(funcOrStr)else binder
 
-class ZE_LU_serverSystem(CoreMixin, PingMixin, ZeidMixin, ForbidMixin, PlayerMixin, AdminMixin, StorageMixin, ForbidListMixin, OpConfigMixin, BroadcastMixin, CommandMixin, serverApi.GetServerSystemCls()):
+class ZE_LU_serverSystem(CoreMixin, PingMixin, ZeidMixin, ForbidMixin, PlayerMixin, AdminMixin, StorageMixin, ForbidListMixin, OpConfigMixin, BroadcastMixin, CommandMixin, ProjectileMixin, serverApi.GetServerSystemCls()):
     # 依赖云端的 /zec 子指令：都要拿 uid、读写 op_config / 封禁名单，
     # 非联机大厅（单机、本地开房）没有这些组件，直接拦掉并给出可读原因，
     # 不要放进去让它们在半路抛 AttributeError 变成「脚本层无响应」。
@@ -126,6 +127,9 @@ class ZE_LU_serverSystem(CoreMixin, PingMixin, ZeidMixin, ForbidMixin, PlayerMix
             gameComp.AddRepeatedTimer(DB.LABA_REFRESH, self._LoadLaba)
         except Exception as e:
             print '[zec] forbid list timer init error err={}'.format(e)
+
+        # 经验瓶子弹：需要 entity tick 事件做逐帧命中判定（移植自旧 ZeProjectileScript）
+        serverApi.AddEntityTickEventWhiteList('minecraft:xp_bottle')
 
         # serverApi.AddEntityTickEventWhiteList('minecraft:husk')
         # serverApi.AddEntityTickEventWhiteList('minecraft:zombie')
@@ -406,11 +410,22 @@ class ZE_LU_serverSystem(CoreMixin, PingMixin, ZeidMixin, ForbidMixin, PlayerMix
         # 云端查询是异步的，放行提示放在回调里补，避免先放行提示再被踢
         self._CheckForbidOnJoin(playerId, uid, now)
 
+    # ---------- 经验瓶子弹判伤（移植自旧 ZeProjectileScript） ----------
+    @Listen('EntityTickServerEvent')
+    def EntityTickServerEvent(self, args):
+        self._HandleProjectileTick(args)
+
+    @Listen('SpawnProjectileServerEvent')
+    def SpawnProjectileServerEvent(self, args):
+        self._HandleProjectileSpawn(args)
+
     @Listen('ProjectileDoHitEffectEvent')
     def ProjectileDoHitEffectEvent(self, args):
         if CMD('/scoreboard players test @s player 1 1', args['srcId']) == CMD('/scoreboard players test @s player 1 1', args['targetId']):
             if args['hitTargetType'] == 'ENTITY':
                 args['cancel'] = True
+        # 经验瓶命中时补一次判伤
+        self._HandleProjectileHitEffect(args)
 
     #op
     @Listen('PlayerPermissionChangeServerEvent')
