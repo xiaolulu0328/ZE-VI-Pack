@@ -59,8 +59,6 @@ execute as @a[scores={player=2}] run function Mechanism/sub/knives
 
 #超级母体
 scoreboard players add @a[scores={player=2}] zombie 0
-scoreboard players set @e[type=command_block_minecart] temp 0
-scoreboard players operation @e[type=command_block_minecart] temp = superzombie mapargs
 execute if score superzombie mapargs matches 1 run scoreboard players set @r[scores={player=2}] zombie -2
 execute if score superzombie mapargs matches 2 run scoreboard players set @r[scores={player=2}] zombie -1
 execute if score superzombie mapargs matches 3 run scoreboard players set @r[scores={player=2}] zombie -2

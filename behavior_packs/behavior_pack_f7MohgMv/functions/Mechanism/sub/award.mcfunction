@@ -21,7 +21,6 @@ execute if entity @a[scores={temp=1}] as @a[scores={player=1,death=0}] run say �
 scoreboard players reset @e temp
 
 #雷霆
-execute at @e[type=lightning_bolt] as @a[scores={death=0},r=4] run scoreboard players set @e[type=command_block_minecart] temp 1
 execute at @e[type=lightning_bolt] as @a[scores={death=0},r=4] run tag @s add 雷
 
 execute as @a[scores={death=0},tag=雷] run say 因 §e雷霆 §e落下§c无处可逃

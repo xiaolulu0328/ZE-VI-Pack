@@ -1,12 +1,10 @@
 #重置计分板
 scoreboard objectives add chaplock dummy
 scoreboard objectives add difflock dummy
-execute as @e[type=command_block_minecart,scores={chaplock=!-1}] run scoreboard players operation chapter date = @e[type=command_block_minecart] chaplock
-execute as @e[type=command_block_minecart,scores={difflock=!-1}] run scoreboard players operation DDArank date = @e[type=command_block_minecart] difflock
+execute as @e[type=command_block_minecart,scores={chaplock=!-1}] run scoreboard players operation chapter date = chaplock date
+execute as @e[type=command_block_minecart,scores={difflock=!-1}] run scoreboard players operation DDArank date = difflock date
 scoreboard players reset @e lightning
 scoreboard players set @a cold -100
-scoreboard players set @e[type=command_block_minecart] storm 0
-scoreboard players set @e[type=command_block_minecart] dh -1
 #scoreboard players reset * ttt
 scoreboard players reset * ice
 scoreboard players reset * warm 
@@ -45,8 +43,10 @@ scoreboard players reset * score
 scoreboard players reset * mapargs
 scoreboard players reset * duration
 scoreboard players reset * skilldate
-scoreboard players set @e[type=command_block_minecart] t -1
+scoreboard players set t date -1
 scoreboard players add @a slow 0
+scoreboard players add DDAnum date 0
+scoreboard players add DDArank date 0
 scoreboard players add @a skill 0
 scoreboard players operation §c僵尸胜场 show = ZWin date
 scoreboard players operation §b人类胜场 show = HWin date

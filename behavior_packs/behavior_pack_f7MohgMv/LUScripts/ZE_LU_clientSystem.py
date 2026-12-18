@@ -126,11 +126,6 @@ class ZE_LU_clientSystem(CoreMixin, HudMixin, TouchMixin, FormMixin, PingMixin, 
         self._formOpen = False
         self.OpenHudForm()
 
-    @Listen('LeftClickBeforeClientEvent')
-    def LeftClickDownEvent(self, args):
-        # CPS 按按下沿计（Before 事件在按下瞬间触发；Release 要等松手才算）
-        self._PushClick(self._leftClicks)
-
     @Listen('RightClickBeforeClientEvent')
     def RightClickDownEvent(self, args):
         self._PushClick(self._rightClicks)

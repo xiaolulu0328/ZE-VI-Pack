@@ -1,7 +1,7 @@
 function MapSelect/seven
 function Mechanism/doortime
-# execute if score chapter date matches 1 run function MapSelect/chapter1/seven
-# execute if score chapter date matches 2 run function MapSelect/chapter2/seven
+execute if score chapter date matches 1 run function MapSelect/chapter1/seven
+execute if score chapter date matches 2 run function MapSelect/chapter2/seven
 # execute if score chapter date matches 3 run function MapSelect/chapter3/seven
 # execute if score chapter date matches 4 run function MapSelect/chapter4/seven
 # execute if score chapter date matches 5 run function MapSelect/chapter5/seven

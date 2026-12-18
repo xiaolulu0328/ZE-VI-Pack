@@ -34,7 +34,7 @@
   "NameSpace": "gvlcc",
   "EditMaterialPaths": [],
   "EditLogFilePath": "",
-  "ServerName": "",
+  "ServerName": "EXPR",
   "StudioPort": 9919,
   "DCWebUrl": "https://x19apigatewayexpr.nie.netease.com",
   "ShowGuide": false,
@@ -45,5 +45,5 @@
   "EditorResourcePackPath": "",
   "EditDate": 1750596434,
   "EditDuration": 97813,
-  "TestDuration": 75923
+  "TestDuration": 78299
 }

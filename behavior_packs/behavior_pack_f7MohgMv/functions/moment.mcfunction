@@ -2,8 +2,8 @@
 execute at @e[type=pig] run tp @a[r=3] ~~-250~
 
 function MapSelect/moment
-# execute if score chapter date matches 1 run function MapSelect/chapter1/moment
-# execute if score chapter date matches 2 run function MapSelect/chapter2/moment
+execute if score chapter date matches 1 run function MapSelect/chapter1/moment
+execute if score chapter date matches 2 run function MapSelect/chapter2/moment
 # execute if score chapter date matches 3 run function MapSelect/chapter3/moment
 # execute if score chapter date matches 4 run function MapSelect/chapter4/moment
 # execute if score chapter date matches 5 run function MapSelect/chapter5/moment
