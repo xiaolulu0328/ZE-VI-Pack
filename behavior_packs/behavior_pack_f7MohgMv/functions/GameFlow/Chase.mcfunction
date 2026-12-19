@@ -1,53 +1,53 @@
 #解除player免感染
 scoreboard players set @a[scores={player=3}] player 1
 #启用DDA 选取母体僵尸
-scoreboard players add DDArank date 0
+scoreboard players add DDArank data 0
 
-execute if score DDArank date matches 8.. run scoreboard players set DDArank date 8
+execute if score DDArank data matches 8.. run scoreboard players set DDArank data 8
 
-execute if score DDArank date matches 0.. run scoreboard players set DDArank date 0
+execute if score DDArank data matches 0.. run scoreboard players set DDArank data 0
 
-scoreboard players reset allplayer date
+scoreboard players reset allplayer data
 
-execute as @a run scoreboard players add allplayer date 1
+execute as @a run scoreboard players add allplayer data 1
 
 #选取母体僵尸 DDA
 
-execute if score DDArank date matches 0..3 if score allplayer date matches 2.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
-execute if score DDArank date matches 0..3 if score allplayer date matches 7.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
-execute if score DDArank date matches 0..3 if score allplayer date matches 11.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
-execute if score DDArank date matches 0..3 if score allplayer date matches 16.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
-execute if score DDArank date matches 0..3 if score allplayer date matches 22.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
-execute if score DDArank date matches 0..3 if score allplayer date matches 28.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
-execute if score DDArank date matches 0..3 if score allplayer date matches 35.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
-execute if score DDArank date matches 0..3 if score allplayer date matches 39.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
+execute if score DDArank data matches 0..3 if score allplayer data matches 2.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
+execute if score DDArank data matches 0..3 if score allplayer data matches 7.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
+execute if score DDArank data matches 0..3 if score allplayer data matches 11.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
+execute if score DDArank data matches 0..3 if score allplayer data matches 16.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
+execute if score DDArank data matches 0..3 if score allplayer data matches 22.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
+execute if score DDArank data matches 0..3 if score allplayer data matches 28.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
+execute if score DDArank data matches 0..3 if score allplayer data matches 35.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
+execute if score DDArank data matches 0..3 if score allplayer data matches 39.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
 
-execute if score DDArank date matches 4..6 if score allplayer date matches 2.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
-execute if score DDArank date matches 4..6 if score allplayer date matches 6.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
-execute if score DDArank date matches 4..6 if score allplayer date matches 9.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
-execute if score DDArank date matches 4..6 if score allplayer date matches 11.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
-execute if score DDArank date matches 4..6 if score allplayer date matches 15.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
-execute if score DDArank date matches 4..6 if score allplayer date matches 19.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
-execute if score DDArank date matches 4..6 if score allplayer date matches 23.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
-execute if score DDArank date matches 4..6 if score allplayer date matches 27.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
-execute if score DDArank date matches 4..6 if score allplayer date matches 31.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
-execute if score DDArank date matches 4..6 if score allplayer date matches 35.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
-execute if score DDArank date matches 4..6 if score allplayer date matches 39.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
+execute if score DDArank data matches 4..6 if score allplayer data matches 2.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
+execute if score DDArank data matches 4..6 if score allplayer data matches 6.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
+execute if score DDArank data matches 4..6 if score allplayer data matches 9.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
+execute if score DDArank data matches 4..6 if score allplayer data matches 11.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
+execute if score DDArank data matches 4..6 if score allplayer data matches 15.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
+execute if score DDArank data matches 4..6 if score allplayer data matches 19.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
+execute if score DDArank data matches 4..6 if score allplayer data matches 23.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
+execute if score DDArank data matches 4..6 if score allplayer data matches 27.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
+execute if score DDArank data matches 4..6 if score allplayer data matches 31.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
+execute if score DDArank data matches 4..6 if score allplayer data matches 35.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
+execute if score DDArank data matches 4..6 if score allplayer data matches 39.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
 
-execute if score DDArank date matches 7.. if score allplayer date matches 2.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
-execute if score DDArank date matches 7.. if score allplayer date matches 5.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
-execute if score DDArank date matches 7.. if score allplayer date matches 8.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
-execute if score DDArank date matches 7.. if score allplayer date matches 10.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
-execute if score DDArank date matches 7.. if score allplayer date matches 13.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
-execute if score DDArank date matches 7.. if score allplayer date matches 16.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
-execute if score DDArank date matches 7.. if score allplayer date matches 19.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
-execute if score DDArank date matches 7.. if score allplayer date matches 22.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
-execute if score DDArank date matches 7.. if score allplayer date matches 25.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
-execute if score DDArank date matches 7.. if score allplayer date matches 28.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
-execute if score DDArank date matches 7.. if score allplayer date matches 31.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
-execute if score DDArank date matches 7.. if score allplayer date matches 34.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
-execute if score DDArank date matches 7.. if score allplayer date matches 37.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
-execute if score DDArank date matches 7.. if score allplayer date matches 40.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
+execute if score DDArank data matches 7.. if score allplayer data matches 2.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
+execute if score DDArank data matches 7.. if score allplayer data matches 5.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
+execute if score DDArank data matches 7.. if score allplayer data matches 8.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
+execute if score DDArank data matches 7.. if score allplayer data matches 10.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
+execute if score DDArank data matches 7.. if score allplayer data matches 13.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
+execute if score DDArank data matches 7.. if score allplayer data matches 16.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
+execute if score DDArank data matches 7.. if score allplayer data matches 19.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
+execute if score DDArank data matches 7.. if score allplayer data matches 22.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
+execute if score DDArank data matches 7.. if score allplayer data matches 25.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
+execute if score DDArank data matches 7.. if score allplayer data matches 28.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
+execute if score DDArank data matches 7.. if score allplayer data matches 31.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
+execute if score DDArank data matches 7.. if score allplayer data matches 34.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
+execute if score DDArank data matches 7.. if score allplayer data matches 37.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
+execute if score DDArank data matches 7.. if score allplayer data matches 40.. run scoreboard players set @r[tag=!nmt,scores={player=1}] player 2
 
 #尸变指数 表现分启用
 #null
@@ -73,11 +73,11 @@ execute as @a[scores={player=2,zombie=-2}] run scoreboard players set @s cd 1
 execute as @a[scores={player=2,zombie=-2}] run function Mechanism/sub/knives
 
 #初始血量 DDA
-execute if score DDArank date matches 1.. run scoreboard players add @a[scores={player=2}] level 1
-execute if score DDArank date matches 2.. run  scoreboard players add @a[scores={player=2}] level 1
-execute if score DDArank date matches 3.. run  scoreboard players add @a[scores={player=2}] level 1
-execute if score DDArank date matches 5.. run  scoreboard players add @a[scores={player=2}] level 1
-execute if score DDArank date matches 7.. run  scoreboard players add @a[scores={player=2}] level 1
+execute if score DDArank data matches 1.. run scoreboard players add @a[scores={player=2}] level 1
+execute if score DDArank data matches 2.. run  scoreboard players add @a[scores={player=2}] level 1
+execute if score DDArank data matches 3.. run  scoreboard players add @a[scores={player=2}] level 1
+execute if score DDArank data matches 5.. run  scoreboard players add @a[scores={player=2}] level 1
+execute if score DDArank data matches 7.. run  scoreboard players add @a[scores={player=2}] level 1
 
 execute as @a[scores={player=2}] run function Mechanism/sub/attribute
 
@@ -88,8 +88,8 @@ title @a actionbar §a@a[scores={player=2}] §c为母体僵尸
 title @a subtitle §a@a[scores={player=2}] §c为母体僵尸
 title @a title §f
 #启用胜负判定
-scoreboard players set GAME date 1
-scoreboard players reset GAMECHASE date
+scoreboard players set GAME data 1
+scoreboard players reset GAMECHASE data
 #表现分重置
 scoreboard players reset * score
 scoreboard players add @a score 0

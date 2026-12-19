@@ -147,7 +147,7 @@ class ZecFormScreen(ScreenNode):
             tag = self.form[index].get('tag', 'undefined')
         self._Notify(index if tag == 'undefined' else tag)
 
-    def Update(self):
+    def Updata(self):
         # 引擎每帧调用，只用来刷滑动条旁边的数值文字
         for index, element in enumerate(self.form):
             if element.get('type') != 'slider':

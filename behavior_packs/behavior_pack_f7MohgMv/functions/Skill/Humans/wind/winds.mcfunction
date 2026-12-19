@@ -18,12 +18,12 @@ execute as @e[name=wind,scores={temp=1}] at @s run kill @s
 #
 
 execute as @e[name=wind] at @s positioned ~~-300~ run tp @a[tag=!zipline,scores={player=2},r=6] ~~~
-execute if score storm date matches 1 as @e[name=wind] at @s positioned ~~-300~ run tp @a[tag=!zipline,scores={player=2},r=5] ~~~
-execute if score storm date matches 2 as @e[name=wind] at @s positioned ~~-300~ run tp @a[tag=!zipline,scores={player=2},r=7] ~~~
+execute if score storm data matches 1 as @e[name=wind] at @s positioned ~~-300~ run tp @a[tag=!zipline,scores={player=2},r=5] ~~~
+execute if score storm data matches 2 as @e[name=wind] at @s positioned ~~-300~ run tp @a[tag=!zipline,scores={player=2},r=7] ~~~
 
 execute as @e[name=wind,tag=grass] at @s positioned ~~-300~ run tp @a[tag=!zipline,scores={player=2},r=8] ~~~
-execute if score storm date matches 1 as @e[name=wind,tag=grass] at @s positioned ~~-300~ run tp @a[tag=!zipline,scores={player=2},r=7] ~~~
-execute if score storm date matches 2 as @e[name=wind,tag=grass] at @s positioned ~~-300~ run tp @a[tag=!zipline,scores={player=2},r=9] ~~~
+execute if score storm data matches 1 as @e[name=wind,tag=grass] at @s positioned ~~-300~ run tp @a[tag=!zipline,scores={player=2},r=7] ~~~
+execute if score storm data matches 2 as @e[name=wind,tag=grass] at @s positioned ~~-300~ run tp @a[tag=!zipline,scores={player=2},r=9] ~~~
 
 
 execute as @e[name=wind] at @s positioned ~~-300~ run scoreboard players set @a[tag=!zipline,scores={player=2},r=6] disarm 5

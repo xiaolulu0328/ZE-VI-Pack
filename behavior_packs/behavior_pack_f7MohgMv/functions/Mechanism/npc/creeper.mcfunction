@@ -30,11 +30,11 @@ event entity @e[type=creeper,scores={creeper=83}] minecraft:stop_exploding
 event entity @e[type=creeper,scores={creeper=85}] minecraft:start_exploding
 
 #根据DDA调整爆炸时间
-execute if score DDArank date matches 7.. run tag @e[type=creeper,scores={creeper=1}] add creeper_explode
+execute if score DDArank data matches 7.. run tag @e[type=creeper,scores={creeper=1}] add creeper_explode
 
-execute if score DDArank date matches 5.. run tag @e[type=creeper,scores={creeper=15}] add creeper_explode
+execute if score DDArank data matches 5.. run tag @e[type=creeper,scores={creeper=15}] add creeper_explode
 
-execute if score DDArank date matches 3.. run tag @e[type=creeper,scores={creeper=35}] add creeper_explode
+execute if score DDArank data matches 3.. run tag @e[type=creeper,scores={creeper=35}] add creeper_explode
 
 #最高50tick爆
 tag @e[type=creeper,scores={creeper=50}] add creeper_explode

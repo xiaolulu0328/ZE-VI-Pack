@@ -16,7 +16,7 @@ scoreboard objectives add tempd dummy tempd
 scoreboard objectives add tempe dummy tempe
 scoreboard objectives add creeper dummy creeper
 scoreboard players reset * creeper
-scoreboard players set t date -1
+scoreboard players set t data -1
 
 #门方块重置
 fill -1032 181 567 -1037 184 567 white_stained_glass

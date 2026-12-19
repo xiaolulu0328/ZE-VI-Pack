@@ -1,19 +1,19 @@
 #TITLE标题
-scoreboard players add @s skilldate 1
-execute as @s[scores={skilldate=1}] at @s run scoreboard players set @s cd 1000
-execute as @s[scores={skilldate=1}] at @s run title @a[scores={skill=6}] actionbar §2草-加强§a释放成功，冷却50秒后可再次使用
+scoreboard players add @s skilldata 1
+execute as @s[scores={skilldata=1}] at @s run scoreboard players set @s cd 1000
+execute as @s[scores={skilldata=1}] at @s run title @a[scores={skill=6}] actionbar §2草-加强§a释放成功，冷却50秒后可再次使用
 
-execute as @s[scores={skilldate=2}] at @s run scoreboard players set @s cd 1100
-execute as @s[scores={skilldate=2}] at @s run title @a[scores={skill=6}] actionbar §2草-加强§a释放成功，冷却55秒后可再次使用
+execute as @s[scores={skilldata=2}] at @s run scoreboard players set @s cd 1100
+execute as @s[scores={skilldata=2}] at @s run title @a[scores={skill=6}] actionbar §2草-加强§a释放成功，冷却55秒后可再次使用
 
-execute as @s[scores={skilldate=3}] at @s run scoreboard players set @s cd 1200
-execute as @s[scores={skilldate=3}] at @s run title @a[scores={skill=6}] actionbar §2草-加强§a释放成功，冷却60秒后可再次使用
+execute as @s[scores={skilldata=3}] at @s run scoreboard players set @s cd 1200
+execute as @s[scores={skilldata=3}] at @s run title @a[scores={skill=6}] actionbar §2草-加强§a释放成功，冷却60秒后可再次使用
 
-execute as @s[scores={skilldate=4}] at @s run scoreboard players set @s cd 1300
-execute as @s[scores={skilldate=4}] at @s run title @a[scores={skill=6}] actionbar §2草-加强§a释放成功，冷却65秒后可再次使用
+execute as @s[scores={skilldata=4}] at @s run scoreboard players set @s cd 1300
+execute as @s[scores={skilldata=4}] at @s run title @a[scores={skill=6}] actionbar §2草-加强§a释放成功，冷却65秒后可再次使用
 
-execute as @s[scores={skilldate=5..}] at @s run scoreboard players set @s cd 1400
-execute as @s[scores={skilldate=5..}] at @s run title @a[scores={skill=6}] actionbar §2草-加强§a释放成功，冷却70秒后可再次使用
+execute as @s[scores={skilldata=5..}] at @s run scoreboard players set @s cd 1400
+execute as @s[scores={skilldata=5..}] at @s run title @a[scores={skill=6}] actionbar §2草-加强§a释放成功，冷却70秒后可再次使用
 
 tag @a remove grass
 tag @p[r=7,scores={player=1,skill=1..,skill=!6}] add grass

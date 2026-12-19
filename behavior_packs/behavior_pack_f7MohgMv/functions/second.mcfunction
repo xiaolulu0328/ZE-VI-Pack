@@ -1,12 +1,12 @@
 function MapSelect/seven
 function Mechanism/doortime
-execute if score chapter date matches 1 run function MapSelect/chapter1/seven
-execute if score chapter date matches 2 run function MapSelect/chapter2/seven
-# execute if score chapter date matches 3 run function MapSelect/chapter3/seven
-# execute if score chapter date matches 4 run function MapSelect/chapter4/seven
-# execute if score chapter date matches 5 run function MapSelect/chapter5/seven
-# execute if score chapter date matches 6 run function MapSelect/chapter6/seven
-# execute if score chapter date matches 7 run function MapSelect/chapter7/seven
+execute if score chapter data matches 1 run function MapSelect/chapter1/seven
+execute if score chapter data matches 2 run function MapSelect/chapter2/seven
+# execute if score chapter data matches 3 run function MapSelect/chapter3/seven
+# execute if score chapter data matches 4 run function MapSelect/chapter4/seven
+# execute if score chapter data matches 5 run function MapSelect/chapter5/seven
+# execute if score chapter data matches 6 run function MapSelect/chapter6/seven
+# execute if score chapter data matches 7 run function MapSelect/chapter7/seven
 
 #玩家中途加入游戏 清除数据
 scoreboard players reset @a temp
@@ -31,25 +31,25 @@ scoreboard players set §2僵尸人数 show 0
 
 execute as @e[type=player,scores={player=2}] run scoreboard players add §2僵尸人数 show 1
 
-execute if score §d存活人类 show matches 0 if score GAME date matches 1 run function GameFlow/ZWin
+execute if score §d存活人类 show matches 0 if score GAME data matches 1 run function GameFlow/ZWin
 
 #每秒技能处理
 #冰墙
-scoreboard players add storm date 0
+scoreboard players add storm data 0
 scoreboard players add @e[type=gvlcc:ice] tempb 1
-execute if score storm date matches 0 at @e[tag=!grass,type=gvlcc:ice,scores={tempb=11..}] run fill ~3~-300~3 ~-3~-295~-3 air replace light_blue_stained_glass
-execute if score storm date matches 0 as @e[tag=!grass,type=gvlcc:ice,scores={tempb=11..}] run kill
-execute if score storm date matches 1 at @e[tag=!grass,type=gvlcc:ice,scores={tempb=8..}] run fill ~3~-300~3 ~-3~-295~-3 air replace light_blue_stained_glass
-execute if score storm date matches 1 as @e[tag=!grass,type=gvlcc:ice,scores={tempb=8..}] run kill
-execute if score storm date matches 2 at @e[tag=!grass,type=gvlcc:ice,scores={tempb=16..}] run fill ~3~-300~3 ~-3~-295~-3 air replace light_blue_stained_glass
-execute if score storm date matches 2 as @e[tag=!grass,type=gvlcc:ice,scores={tempb=16..}] run kill
+execute if score storm data matches 0 at @e[tag=!grass,type=gvlcc:ice,scores={tempb=11..}] run fill ~3~-300~3 ~-3~-295~-3 air replace light_blue_stained_glass
+execute if score storm data matches 0 as @e[tag=!grass,type=gvlcc:ice,scores={tempb=11..}] run kill
+execute if score storm data matches 1 at @e[tag=!grass,type=gvlcc:ice,scores={tempb=8..}] run fill ~3~-300~3 ~-3~-295~-3 air replace light_blue_stained_glass
+execute if score storm data matches 1 as @e[tag=!grass,type=gvlcc:ice,scores={tempb=8..}] run kill
+execute if score storm data matches 2 at @e[tag=!grass,type=gvlcc:ice,scores={tempb=16..}] run fill ~3~-300~3 ~-3~-295~-3 air replace light_blue_stained_glass
+execute if score storm data matches 2 as @e[tag=!grass,type=gvlcc:ice,scores={tempb=16..}] run kill
 
-execute if score storm date matches 0 at @e[tag=grass,type=gvlcc:ice,scores={tempb=16..}] run fill ~5~-300~5 ~-5~-292~-5 air replace green_stained_glass
-execute if score storm date matches 0 as @e[tag=grass,type=gvlcc:ice,scores={tempb=16..}] run kill
-execute if score storm date matches 1 at @e[tag=grass,type=gvlcc:ice,scores={tempb=13..}] run fill ~5~-300~5 ~-5~-292~-5 air replace green_stained_glass
-execute if score storm date matches 1 as @e[tag=grass,type=gvlcc:ice,scores={tempb=13..}] run kill
-execute if score storm date matches 2 at @e[tag=grass,type=gvlcc:ice,scores={tempb=21..}] run fill ~5~-300~5 ~-5~-292~-5 air replace green_stained_glass
-execute if score storm date matches 2 as @e[tag=grass,type=gvlcc:ice,scores={tempb=21..}] run kill
+execute if score storm data matches 0 at @e[tag=grass,type=gvlcc:ice,scores={tempb=16..}] run fill ~5~-300~5 ~-5~-292~-5 air replace green_stained_glass
+execute if score storm data matches 0 as @e[tag=grass,type=gvlcc:ice,scores={tempb=16..}] run kill
+execute if score storm data matches 1 at @e[tag=grass,type=gvlcc:ice,scores={tempb=13..}] run fill ~5~-300~5 ~-5~-292~-5 air replace green_stained_glass
+execute if score storm data matches 1 as @e[tag=grass,type=gvlcc:ice,scores={tempb=13..}] run kill
+execute if score storm data matches 2 at @e[tag=grass,type=gvlcc:ice,scores={tempb=21..}] run fill ~5~-300~5 ~-5~-292~-5 air replace green_stained_glass
+execute if score storm data matches 2 as @e[tag=grass,type=gvlcc:ice,scores={tempb=21..}] run kill
 
 #火伤害
 execute at @e[name=fire] positioned ~~-300~ as @a[r=12,scores={player=2}] run damage @s 9 override entity @s
@@ -119,6 +119,11 @@ replaceitem entity @a[scores={player=2,zombie=5}] slot.armor.head 0 gvlcc:g1
 replaceitem entity @a[scores={player=2,zombie=5}] slot.armor.chest 0 gvlcc:g2
 replaceitem entity @a[scores={player=2,zombie=5}] slot.armor.legs 0 gvlcc:g3
 replaceitem entity @a[scores={player=2,zombie=5}] slot.armor.feet 0 gvlcc:g4
+
+replaceitem entity @a[scores={player=2,zombie=6}] slot.armor.head 0 gvlcc:h1
+replaceitem entity @a[scores={player=2,zombie=6}] slot.armor.chest 0 gvlcc:h2
+replaceitem entity @a[scores={player=2,zombie=6}] slot.armor.legs 0 gvlcc:h3
+replaceitem entity @a[scores={player=2,zombie=6}] slot.armor.feet 0 gvlcc:h4
 
 replaceitem entity @a[scores={player=2,zombie=-1}] slot.armor.head 0 gvlcc:e1
 replaceitem entity @a[scores={player=2,zombie=-1}] slot.armor.chest 0 gvlcc:e2

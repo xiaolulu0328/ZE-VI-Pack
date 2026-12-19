@@ -494,7 +494,7 @@
     "offset": [ 2, -27 ],
     "$scrolling_content": "netease_chat.messages_stack_panel",
     "$scroll_size": [ 5, "100%-4px" ],
-    "$jump_to_bottom_on_update": true,
+    "$jump_to_bottom_on_updata": true,
     "$show_background": false,
     "$always_handle_scrolling": true
   },

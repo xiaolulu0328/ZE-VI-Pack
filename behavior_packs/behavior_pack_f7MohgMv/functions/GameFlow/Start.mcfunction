@@ -1,18 +1,18 @@
 #重置计分板
 scoreboard objectives add chaplock dummy
 scoreboard objectives add difflock dummy
-execute as @e[type=command_block_minecart,scores={chaplock=!-1}] run scoreboard players operation chapter date = chaplock date
-execute as @e[type=command_block_minecart,scores={difflock=!-1}] run scoreboard players operation DDArank date = difflock date
+execute as @e[type=command_block_minecart,scores={chaplock=!-1}] run scoreboard players operation chapter data = chaplock data
+execute as @e[type=command_block_minecart,scores={difflock=!-1}] run scoreboard players operation DDArank data = difflock data
 scoreboard players reset @e lightning
 scoreboard players set @a cold -100
 #scoreboard players reset * ttt
 scoreboard players reset * ice
 scoreboard players reset * warm 
-scoreboard players reset GAMEOVER date
+scoreboard players reset GAMEOVER data
 scoreboard players reset * death
 scoreboard players reset * tempb
 scoreboard players reset * temp
-#保存胜场数据scoreboard players reset * date
+#保存胜场数据scoreboard players reset * data
 scoreboard players reset * zombie
 scoreboard players reset * skill
 # scoreboard players reset * knife
@@ -42,16 +42,16 @@ scoreboard players reset * score
 #11/26加入 chapter
 scoreboard players reset * mapargs
 scoreboard players reset * duration
-scoreboard players reset * skilldate
-scoreboard players set t date -1
+scoreboard players reset * skilldata
+scoreboard players set t data -1
 scoreboard players add @a slow 0
-scoreboard players add DDAnum date 0
-scoreboard players add DDArank date 0
+scoreboard players add DDAnum data 0
+scoreboard players add DDArank data 0
 scoreboard players add @a skill 0
-scoreboard players operation §c僵尸胜场 show = ZWin date
-scoreboard players operation §b人类胜场 show = HWin date
+scoreboard players operation §c僵尸胜场 show = ZWin data
+scoreboard players operation §b人类胜场 show = HWin data
 
-#GAME DATE SET
+#GAME data SET
 gamerule commandblockoutput false
 gamerule commandblocksenabled true
 gamerule dodaylightcycle false
@@ -86,8 +86,8 @@ gamerule keepinventory false
 clear @a
 xp -9999l @a
 scoreboard players set @a player 1
-scoreboard players set GAMECHASE date 10
-scoreboard players set GAME date 2
+scoreboard players set GAMECHASE data 10
+scoreboard players set GAME data 2
 scoreboard players set @a death 2
 kill @a
 inputpermission set @a movement enabled
@@ -95,11 +95,11 @@ tag @a remove fire
 
 #DDA NUM 计算处理
 
-execute if score DDArank date matches 1.. if score DDAnum date matches ..0 run scoreboard players add DDArank date -1
+execute if score DDArank data matches 1.. if score DDAnum data matches ..0 run scoreboard players add DDArank data -1
 
-execute if score DDAnum date matches ..0 run scoreboard players set DDAnum date 4
+execute if score DDAnum data matches ..0 run scoreboard players set DDAnum data 4
 
-execute if score DDArank date matches 8.. run scoreboard players set DDArank date 7
+execute if score DDArank data matches 8.. run scoreboard players set DDArank data 7
 
 #重置场上数据
 execute as @e[type=gvlcc:ice,tag=grass] run fill ~5~-300~5 ~-5~-292~-5 air replace green_stained_glass
@@ -111,15 +111,15 @@ title @a actionbar §a母体僵尸将在10秒后出现，快跑
 
 #场景选取
 function MapSelect/birchstate
-scoreboard players add chapter date 0
-execute if score chapter date matches ..0 run scoreboard players set chapter date 1
-execute if score chapter date matches 1 run function MapSelect/chapter1/birchstate
-execute if score chapter date matches 2 run function MapSelect/chapter2/birchstate
-execute if score chapter date matches 3 run function MapSelect/chapter3/birchstate
-execute if score chapter date matches 4 run function MapSelect/chapter4/birchstate
-execute if score chapter date matches 5 run function MapSelect/chapter5/birchstate
-execute if score chapter date matches 6 run function MapSelect/chapter6/birchstate
-execute if score chapter date matches 7 run function MapSelect/chapter7/birchstate
+scoreboard players add chapter data 0
+execute if score chapter data matches ..0 run scoreboard players set chapter data 1
+execute if score chapter data matches 1 run function MapSelect/chapter1/birchstate
+execute if score chapter data matches 2 run function MapSelect/chapter2/birchstate
+execute if score chapter data matches 3 run function MapSelect/chapter3/birchstate
+execute if score chapter data matches 4 run function MapSelect/chapter4/birchstate
+execute if score chapter data matches 5 run function MapSelect/chapter5/birchstate
+execute if score chapter data matches 6 run function MapSelect/chapter6/birchstate
+execute if score chapter data matches 7 run function MapSelect/chapter7/birchstate
 
 #神器保护
 effect @e[type=gvlcc:skillblackhole] resistance 999 6 true

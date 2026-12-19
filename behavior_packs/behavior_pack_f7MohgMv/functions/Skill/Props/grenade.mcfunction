@@ -41,9 +41,9 @@ execute as @e[type=gvlcc:fire] at @s positioned ~-3~-303~-3 run scoreboard playe
 scoreboard players set @a[scores={fire=1..,zombie=-1,duration=0..}] fire 0
 effect @a[scores={fire=1..,player=2}] slowness 1 2 true
 
-execute if score storm date matches 0 run kill @e[type=gvlcc:fire,scores={tempb=300..}]
-execute if score storm date matches 1 run kill @e[type=gvlcc:fire,scores={tempb=150..}]
-execute if score storm date matches 2 run kill @e[type=gvlcc:fire,scores={tempb=200..}]
+execute if score storm data matches 0 run kill @e[type=gvlcc:fire,scores={tempb=300..}]
+execute if score storm data matches 1 run kill @e[type=gvlcc:fire,scores={tempb=150..}]
+execute if score storm data matches 2 run kill @e[type=gvlcc:fire,scores={tempb=200..}]
 
 
 #黑洞雷
@@ -65,18 +65,18 @@ scoreboard players add @e[type=gvlcc:blackhole,scores={tempd=7}] tempc 1
 scoreboard players set @e[type=gvlcc:blackhole,scores={tempd=7}] tempd 0
 
 #explode
-execute if score storm date matches 0 as @e[type=gvlcc:blackhole,scores={tempc=14}] at @s positioned ~~0.5~ run particle minecraft:huge_explosion_emitter ~~~
-execute if score storm date matches 0 as @e[type=gvlcc:blackhole,scores={tempc=14}] at @s positioned ~~0.5~ run particle gvlcc:blackhole ~~-0.5~
-execute if score storm date matches 0 as @e[type=gvlcc:blackhole,scores={tempc=14}] at @s positioned ~~0.5~ run particle minecraft:wither_boss_invulnerable ~~~
-execute if score storm date matches 0 as @e[type=gvlcc:blackhole,scores={tempc=14}] at @s positioned ~~0.5~ run playsound random.explode @a ~~~
+execute if score storm data matches 0 as @e[type=gvlcc:blackhole,scores={tempc=14}] at @s positioned ~~0.5~ run particle minecraft:huge_explosion_emitter ~~~
+execute if score storm data matches 0 as @e[type=gvlcc:blackhole,scores={tempc=14}] at @s positioned ~~0.5~ run particle gvlcc:blackhole ~~-0.5~
+execute if score storm data matches 0 as @e[type=gvlcc:blackhole,scores={tempc=14}] at @s positioned ~~0.5~ run particle minecraft:wither_boss_invulnerable ~~~
+execute if score storm data matches 0 as @e[type=gvlcc:blackhole,scores={tempc=14}] at @s positioned ~~0.5~ run playsound random.explode @a ~~~
 
-execute if score storm date matches 1.. as @e[type=gvlcc:blackhole,scores={tempc=20}] at @s positioned ~~0.5~ run particle minecraft:huge_explosion_emitter ~~~
-execute if score storm date matches 1.. as @e[type=gvlcc:blackhole,scores={tempc=20}] at @s positioned ~~0.5~ run particle gvlcc:blackhole ~~-0.5~
-execute if score storm date matches 1.. as @e[type=gvlcc:blackhole,scores={tempc=20}] at @s positioned ~~0.5~ run particle minecraft:wither_boss_invulnerable ~~~
-execute if score storm date matches 1.. as @e[type=gvlcc:blackhole,scores={tempc=20}] at @s positioned ~~0.5~ run playsound random.explode @a ~~~
+execute if score storm data matches 1.. as @e[type=gvlcc:blackhole,scores={tempc=20}] at @s positioned ~~0.5~ run particle minecraft:huge_explosion_emitter ~~~
+execute if score storm data matches 1.. as @e[type=gvlcc:blackhole,scores={tempc=20}] at @s positioned ~~0.5~ run particle gvlcc:blackhole ~~-0.5~
+execute if score storm data matches 1.. as @e[type=gvlcc:blackhole,scores={tempc=20}] at @s positioned ~~0.5~ run particle minecraft:wither_boss_invulnerable ~~~
+execute if score storm data matches 1.. as @e[type=gvlcc:blackhole,scores={tempc=20}] at @s positioned ~~0.5~ run playsound random.explode @a ~~~
 
-execute if score storm date matches 0 run kill @e[type=gvlcc:blackhole,scores={tempc=14..}]
-execute if score storm date matches 1.. run kill @e[type=gvlcc:blackhole,scores={tempc=20..}]
+execute if score storm data matches 0 run kill @e[type=gvlcc:blackhole,scores={tempc=14..}]
+execute if score storm data matches 1.. run kill @e[type=gvlcc:blackhole,scores={tempc=20..}]
 
 #冰冻雷
 execute as @e[type=snowball] at @s run particle minecraft:water_drip_particle ~~0.1~
@@ -87,9 +87,9 @@ execute as @e[type=gvlcc:propice] at @s run function Skill/Props/firebottle
 execute as @e[type=gvlcc:freeze] at @s run tp ~~~
 
 #Explode
-execute if score storm date matches 0 as @e[type=gvlcc:propice] at @s run scoreboard players set @a[tag=!zipline,scores={player=2},r=7] freeze 50
-execute if score storm date matches 1 as @e[type=gvlcc:propice] at @s run scoreboard players set @a[tag=!zipline,scores={player=2},r=7] freeze 35
-execute if score storm date matches 2 as @e[type=gvlcc:propice] at @s run scoreboard players set @a[tag=!zipline,scores={player=2},r=7] freeze 70
+execute if score storm data matches 0 as @e[type=gvlcc:propice] at @s run scoreboard players set @a[tag=!zipline,scores={player=2},r=7] freeze 50
+execute if score storm data matches 1 as @e[type=gvlcc:propice] at @s run scoreboard players set @a[tag=!zipline,scores={player=2},r=7] freeze 35
+execute if score storm data matches 2 as @e[type=gvlcc:propice] at @s run scoreboard players set @a[tag=!zipline,scores={player=2},r=7] freeze 70
 
 execute as @e[type=gvlcc:propice] at @s as @a[scores={player=2,freeze=1..},r=7] at @s positioned ~~300~ run kill @e[type=gvlcc:freeze,c=1,r=3]
 execute as @e[type=gvlcc:propice] at @s as @a[scores={player=2},r=7] at @s run summon gvlcc:freeze ~~300~ 0 0
@@ -99,9 +99,9 @@ execute as @e[type=gvlcc:freeze] at @s positioned ~~-300~ run tp @p[scores={free
 scoreboard players add @a[scores={freeze=1..}] freeze -1
 scoreboard players add @e[type=gvlcc:freeze] temp 1
 
-execute if score storm date matches 0 run kill @e[type=gvlcc:freeze,scores={temp=50..}]
-execute if score storm date matches 1 run kill @e[type=gvlcc:freeze,scores={temp=35..}]
-execute if score storm date matches 2 run kill @e[type=gvlcc:freeze,scores={temp=70..}]
+execute if score storm data matches 0 run kill @e[type=gvlcc:freeze,scores={temp=50..}]
+execute if score storm data matches 1 run kill @e[type=gvlcc:freeze,scores={temp=35..}]
+execute if score storm data matches 2 run kill @e[type=gvlcc:freeze,scores={temp=70..}]
 
 kill @e[type=gvlcc:propice]
 

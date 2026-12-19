@@ -2,9 +2,9 @@
 title @a subtitle §c僵尸胜利
 title @a title §cZOMBIES WIN
 
-#Date
-scoreboard players add ZWin date 1
-scoreboard players add DDAnum date -1
+#data
+scoreboard players add ZWin data 1
+scoreboard players add DDAnum data -1
 
 function MapSelect/zwin
 

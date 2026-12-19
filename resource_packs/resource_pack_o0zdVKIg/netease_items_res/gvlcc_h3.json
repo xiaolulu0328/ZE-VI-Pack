@@ -1,0 +1,11 @@
+{
+    "format_version": "1.10",
+    "minecraft:item": {
+        "components": {
+            "minecraft:icon": "gvlcc:h3"
+        },
+        "description": {
+            "identifier": "gvlcc:h3"
+        }
+    }
+}

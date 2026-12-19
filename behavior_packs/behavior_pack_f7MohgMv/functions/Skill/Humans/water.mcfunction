@@ -1,6 +1,6 @@
 scoreboard players set @s cd 500
-execute if score storm date matches 0 as @a[scores={player=1,skill=2}] run scoreboard players set @s cd 500
-execute if score storm date matches 1.. as @a[scores={player=1,skill=2}] run scoreboard players set @s cd 300
+execute if score storm data matches 0 as @a[scores={player=1,skill=2}] run scoreboard players set @s cd 500
+execute if score storm data matches 1.. as @a[scores={player=1,skill=2}] run scoreboard players set @s cd 300
 
 
 summon gvlcc:propice ^^1^7
@@ -21,10 +21,10 @@ execute as @e[type=gvlcc:propice] at @s run function Skill/Props/firebottle
 execute as @e[type=gvlcc:freeze] at @s run tp ~~~
 
 #Explode
-# execute as @s[tag=grass] if score storm date matches 0 as @e[type=gvlcc:propice] at @s run say @a[tag=!zipline,scores={player=2},r=7]
-execute as @s[tag=grass] if score storm date matches 0 as @e[type=gvlcc:propice] at @s run scoreboard players set @a[tag=!zipline,scores={player=2},r=7] freeze 100
-execute as @s[tag=grass] if score storm date matches 1 as @e[type=gvlcc:propice] at @s run scoreboard players set @a[tag=!zipline,scores={player=2},r=7] freeze 70
-execute as @s[tag=grass] if score storm date matches 2 as @e[type=gvlcc:propice] at @s run scoreboard players set @a[tag=!zipline,scores={player=2},r=7] freeze 140
+# execute as @s[tag=grass] if score storm data matches 0 as @e[type=gvlcc:propice] at @s run say @a[tag=!zipline,scores={player=2},r=7]
+execute as @s[tag=grass] if score storm data matches 0 as @e[type=gvlcc:propice] at @s run scoreboard players set @a[tag=!zipline,scores={player=2},r=7] freeze 100
+execute as @s[tag=grass] if score storm data matches 1 as @e[type=gvlcc:propice] at @s run scoreboard players set @a[tag=!zipline,scores={player=2},r=7] freeze 70
+execute as @s[tag=grass] if score storm data matches 2 as @e[type=gvlcc:propice] at @s run scoreboard players set @a[tag=!zipline,scores={player=2},r=7] freeze 140
 
 execute as @e[type=gvlcc:propice] at @s as @a[scores={player=2,freeze=1..},r=7] at @s positioned ~~300~ run kill @e[type=gvlcc:freeze,c=1,r=3]
 execute as @e[type=gvlcc:propice] at @s as @a[scores={player=2},r=7] at @s run summon gvlcc:freeze ~~300~ 0 0

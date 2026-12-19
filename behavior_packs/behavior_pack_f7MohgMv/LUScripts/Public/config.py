@@ -83,6 +83,7 @@ ADMIN_ANNOUNCE_GAP = 60
 # 例：ADMIN_NAMES = ['Steve', '小明']
 ADMIN_NAMES = [
     '玩游戏的小陆陆',
+    'Steve',
 ]
 # 本地名单成员是否同时算超级管理员（能用 /zec admin 等超管指令）。
 # 默认 False：非大厅环境没有云端存储，/zec admin 的写入必然失败，

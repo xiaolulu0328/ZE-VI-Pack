@@ -89,7 +89,7 @@ behavior_packs/behavior_pack_f7MohgMv/LUScripts/
 ## 5. 已知遗留 / 坑（动手前先看）
 
 1. **MapSelect 悬空引用**：`functions/MapSelect/` 整目录已删，但有活引用：`functions\moment.mcfunction:4`、`functions\second.mcfunction:1`、`functions\GameFlow\HWin.mcfunction:15`、`functions\GameFlow\Start.mcfunction:113` 与 `:116-122`、`functions\GameFlow\ZWin.mcfunction:9`。若日志出现 `Failed to execute 'function' … MapSelect` 从这里查。
-2. `storm` 计分板写入点只剩 `second.mcfunction:38` 的 `add storm date 0`；冷/热/暴风档位的动态变化已无来源（旧写入点随 MapSelect 消失），天气相关逻辑是否补回需和用户确认。
+2. `storm` 计分板写入点只剩 `second.mcfunction:38` 的 `add storm data 0`；冷/热/暴风档位的动态变化已无来源（旧写入点随 MapSelect 消失），天气相关逻辑是否补回需和用户确认。
 3. `/zec music`：服务端已无处理分支；客户端仍保留 `@Listen("ZecMusicEvent")`（调用 `PlayCustomMusic` + `SetBlockRenderDistance(160)`）。
 4. 旧 `main_weapon` 双武器机制已随基线删除；人类当前主武器是经验瓶（现已有判伤）。平衡数值以 `functions/` 为准。
 5. 旧版本封禁记录不再读取；封禁只看 ExtraData / 云端 `zecForbidList`。

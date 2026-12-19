@@ -186,6 +186,18 @@
         },
         "gvlcc:main_weapon": {
             "textures": "textures/items/gvlcc_main_weapon"
+        },
+        "gvlcc:h1": {
+            "textures": "textures/items/slime"
+        },
+        "gvlcc:h2": {
+            "textures": "textures/items/slime"
+        },
+        "gvlcc:h3": {
+            "textures": "textures/items/slime"
+        },
+        "gvlcc:h4": {
+            "textures": "textures/items/slime"
         }
     },
     "texture_name": "atlas.items"

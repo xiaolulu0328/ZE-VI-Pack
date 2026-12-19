@@ -17,8 +17,8 @@ scoreboard objectives add tempd dummy tempd
 scoreboard objectives add tempe dummy tempe
 scoreboard objectives add creeper dummy creeper
 scoreboard players reset * creeper
-scoreboard players set tempe date 0
-scoreboard players set t date -1
+scoreboard players set tempe data 0
+scoreboard players set t data -1
 
 #门方块重置
 fill -4 7 4 -8 13 4 gray_stained_glass
@@ -33,4 +33,4 @@ scoreboard players add ice mapargs 2
 scoreboard players add fire mapargs 1
 scoreboard players add superzombie mapargs 2
 
-scoreboard players set GAMECHASE date 8
+scoreboard players set GAMECHASE data 8

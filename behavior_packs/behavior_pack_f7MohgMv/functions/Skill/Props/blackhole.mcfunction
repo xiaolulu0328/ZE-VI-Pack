@@ -1,7 +1,7 @@
 scoreboard objectives add death dummy
 scoreboard objectives add tempb dummy
 scoreboard objectives add temp dummy
-scoreboard objectives add date dummy
+scoreboard objectives add data dummy
 scoreboard objectives add zombie dummy
 scoreboard objectives add skill dummy
 scoreboard objectives add knife dummy
@@ -23,7 +23,7 @@ scoreboard objectives add score dummy
 scoreboard objectives add chapter dummy
 scoreboard objectives add mapargs dummy
 scoreboard objectives add duration dummy
-scoreboard objectives add skilldate dummy
+scoreboard objectives add skilldata dummy
 
 scoreboard objectives add storm dummy
 scoreboard objectives add ice dummy
@@ -35,9 +35,9 @@ scoreboard objectives add route dummy
 
 scoreboard objectives setdisplay sidebar show
 
-scoreboard players set DDArank date 2
-scoreboard players set DDAnum date 2
-scoreboard players set GAMEOVER date 10
+scoreboard players set DDArank data 2
+scoreboard players set DDAnum data 2
+scoreboard players set GAMEOVER data 10
 
 gamerule commandblockoutput false
 gamerule commandblocksenabled true

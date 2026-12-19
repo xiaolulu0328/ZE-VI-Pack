@@ -1,20 +1,20 @@
 #DDA启用 道具分配
-scoreboard players add DDArank date 0
+scoreboard players add DDArank data 0
 
-execute if score DDArank date matches 8.. run scoreboard players set DDArank date 8
+execute if score DDArank data matches 8.. run scoreboard players set DDArank data 8
 
-execute if score DDArank date matches 0.. run scoreboard players set DDArank date 0
+execute if score DDArank data matches 0.. run scoreboard players set DDArank data 0
 
 #道具给予
 #hard
-execute if score DDArank date matches ..5 run give @r[scores={player=1}] snowball
+execute if score DDArank data matches ..5 run give @r[scores={player=1}] snowball
 #normal
-execute if score DDArank date matches ..3 run give @r[scores={player=1}] ender_pearl
-execute if score DDArank date matches ..3 run give @r[scores={player=1}] snowball
+execute if score DDArank data matches ..3 run give @r[scores={player=1}] ender_pearl
+execute if score DDArank data matches ..3 run give @r[scores={player=1}] snowball
 #easy
-execute if score DDArank date matches ..1 run give @r[scores={player=1}] snowball
-execute if score DDArank date matches ..1 run give @r[scores={player=1}] ender_pearl
-execute if score DDArank date matches ..1 run give @r[scores={player=1}] ender_pearl
+execute if score DDArank data matches ..1 run give @r[scores={player=1}] snowball
+execute if score DDArank data matches ..1 run give @r[scores={player=1}] ender_pearl
+execute if score DDArank data matches ..1 run give @r[scores={player=1}] ender_pearl
 #baka
 
 #系数分配

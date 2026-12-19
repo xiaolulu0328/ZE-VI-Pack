@@ -223,7 +223,7 @@ class DraggableButtonClient(clientApi.GetClientSystemCls()):
     def _CorrectPosAndSave(self, entryKey, fromSaved=False):
         ui = self._draggableUiNodes[entryKey]
         if not ui.GetSize(entryKey[1]):
-            return# 节点已移除时GetSize返回None，直接返回防止Update报错
+            return# 节点已移除时GetSize返回None，直接返回防止Updata报错
         #事件纠正以保存位置为基准：重建后的当前实际位置可能是引擎回填的临时值，按它纠正并存档会使漂移逐次累积
         #存档是相对父控件的本地坐标，不能直接当全局坐标传给_CorrectButtonPos（手机端父控件有全局偏移，
         #会被SetGlobalPosition换算回本地时减掉，导致每次落地向左漂移该偏移量），须先SetPosition还原成实际位置再纠正
@@ -250,7 +250,7 @@ class DraggableButtonClient(clientApi.GetClientSystemCls()):
         if (args.get('id') or args.get('actorId'))!=PID: return
         self._delayFunc.append((self._OnScreenSizeChangedAfter, args))
 
-    def Update(self):
+    def Updata(self):
         for func, arg in self._delayFunc:
             func(arg)
         del self._delayFunc[:]
