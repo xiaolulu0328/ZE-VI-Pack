@@ -108,7 +108,7 @@ class ZecHudScreen(ScreenNode):
         print '[zec] hud created'
         self.ApplyFlags(self.flags)
 
-    def Updata(self):
+    def Update(self):
         self._tick += 1
         if self._tick % _RefreshEvery():
             return
